@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T18:44:26.634Z",
+  "updatedAt": "2026-12-21T19:12:45.911Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 49,
     "built": 0,
     "inProgress": 1,
-    "planned": 50
+    "planned": 49
   },
   "currentlyBuilding": {
     "id": 33,
@@ -621,7 +621,7 @@
     {
       "id": 51,
       "slug": "forgotten-web-ring",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Codeberg Pages",
       "liveUrl": "https://1nc0gn30.codeberg.page/geocities-core",
       "repoUrl": "https://github.com/1nc0gn30/forgotten-web-ring",
