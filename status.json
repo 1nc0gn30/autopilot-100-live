@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T04:44:33.365Z",
+  "updatedAt": "2026-12-21T05:12:33.674Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 22,
     "built": 0,
-    "inProgress": 0,
-    "planned": 78
+    "inProgress": 1,
+    "planned": 77
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 23,
+    "slug": "mycelium-colony-canvas",
+    "name": "Physarum Transit Solver",
+    "day": 8,
+    "startedAt": "2026-12-21T05:12:33.673Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -279,7 +285,7 @@
     {
       "id": 23,
       "slug": "mycelium-colony-canvas",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Cloudflare Pages",
       "liveUrl": "https://physarum-transit.pages.dev",
       "repoUrl": "https://github.com/1nc0gn30/mycelium-colony-canvas",
