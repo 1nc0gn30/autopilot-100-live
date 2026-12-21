@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T18:42:45.458Z",
+  "updatedAt": "2026-12-21T18:44:26.634Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 48,
+    "live": 49,
     "built": 0,
     "inProgress": 1,
     "planned": 50
@@ -609,14 +609,14 @@
     {
       "id": 50,
       "slug": "morphing-liquid-typography",
-      "status": "In Progress",
-      "host": "Firebase Hosting",
-      "liveUrl": "https://ink-bleed-titles.web.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/morphing-liquid-typography/",
       "repoUrl": "https://github.com/1nc0gn30/morphing-liquid-typography",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 77474,
+      "builtAt": "2026-12-21T18:44:20.041Z",
+      "deployedAt": "2026-12-21T18:44:26.633Z"
     },
     {
       "id": 51,
