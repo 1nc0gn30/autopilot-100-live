@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T07:44:12.191Z",
+  "updatedAt": "2026-12-21T08:12:36.345Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 28,
     "built": 0,
-    "inProgress": 0,
-    "planned": 72
+    "inProgress": 1,
+    "planned": 71
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 29,
+    "slug": "halftone-wipe-editorial",
+    "name": "Riso Print Cut Sequence",
+    "day": 9,
+    "startedAt": "2026-12-21T08:12:36.344Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -351,7 +357,7 @@
     {
       "id": 29,
       "slug": "halftone-wipe-editorial",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Netlify",
       "liveUrl": "https://riso-cut-sequence.netlify.app",
       "repoUrl": "https://github.com/1nc0gn30/halftone-wipe-editorial",
