@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T23:15:43.447Z",
+  "updatedAt": "2026-12-21T23:42:49.988Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 58,
     "built": 0,
     "inProgress": 1,
-    "planned": 41
+    "planned": 40
   },
   "currentlyBuilding": {
     "id": 33,
@@ -729,7 +729,7 @@
     {
       "id": 60,
       "slug": "dialup-handshake-decoded",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "GitHub Pages",
       "liveUrl": "https://1nc0gn30.github.io/v90-handshake",
       "repoUrl": "https://github.com/1nc0gn30/dialup-handshake-decoded",
