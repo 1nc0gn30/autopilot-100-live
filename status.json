@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T00:34:38.778Z",
+  "updatedAt": "2026-12-21T00:42:29.475Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 13,
     "built": 0,
-    "inProgress": 0,
-    "planned": 87
+    "inProgress": 1,
+    "planned": 86
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 14,
+    "slug": "tempest-van-eck-lab",
+    "name": "Van Eck PHREAK Radio",
+    "day": 5,
+    "startedAt": "2026-12-21T00:42:29.473Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -171,7 +177,7 @@
     {
       "id": 14,
       "slug": "tempest-van-eck-lab",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "GitHub Pages",
       "liveUrl": "https://1nc0gn30.github.io/van-eck-history",
       "repoUrl": "https://github.com/1nc0gn30/tempest-van-eck-lab",
