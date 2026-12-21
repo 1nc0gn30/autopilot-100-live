@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T16:42:43.697Z",
+  "updatedAt": "2026-12-21T16:44:54.033Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 44,
+    "live": 45,
     "built": 0,
     "inProgress": 1,
     "planned": 54
@@ -561,14 +561,14 @@
     {
       "id": 46,
       "slug": "karplus-strong-loom",
-      "status": "In Progress",
-      "host": "Netlify",
-      "liveUrl": "https://plucked-string-loom.netlify.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/karplus-strong-loom/",
       "repoUrl": "https://github.com/1nc0gn30/karplus-strong-loom",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 99509,
+      "builtAt": "2026-12-21T16:44:47.149Z",
+      "deployedAt": "2026-12-21T16:44:54.032Z"
     },
     {
       "id": 47,
