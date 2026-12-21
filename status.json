@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T06:42:35.032Z",
+  "updatedAt": "2026-12-21T06:44:20.551Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 25,
+    "live": 26,
     "built": 0,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 74
   },
-  "currentlyBuilding": {
-    "id": 26,
-    "slug": "magnetic-tape-archive",
-    "name": "Delay-Line Memory 1949",
-    "day": 8,
-    "startedAt": "2026-12-21T06:42:35.030Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -321,14 +315,14 @@
     {
       "id": 26,
       "slug": "magnetic-tape-archive",
-      "status": "In Progress",
-      "host": "Firebase Hosting",
-      "liveUrl": "https://delay-line-1949.web.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/magnetic-tape-archive/",
       "repoUrl": "https://github.com/1nc0gn30/magnetic-tape-archive",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 83023,
+      "builtAt": "2026-12-21T06:44:14.293Z",
+      "deployedAt": "2026-12-21T06:44:20.550Z"
     },
     {
       "id": 27,
