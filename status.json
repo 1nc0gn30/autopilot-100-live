@@ -1,12 +1,12 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T00:34:14.867Z",
+  "updatedAt": "2026-12-21T00:34:38.778Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 12,
-    "built": 1,
+    "live": 13,
+    "built": 0,
     "inProgress": 0,
     "planned": 87
   },
@@ -159,14 +159,14 @@
     {
       "id": 13,
       "slug": "match-cut-atlas",
-      "status": "Built",
-      "host": "Netlify",
-      "liveUrl": "https://match-cut-lab.netlify.app",
-      "repoUrl": "https://github.com/1nc0gn30/match-cut-atlas",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/autopilot-100-live/sites/match-cut-atlas/",
+      "repoUrl": "https://github.com/1nc0gn30/autopilot-100-live/tree/main/sites/match-cut-atlas",
       "builtModel": "gemini-helium-medium",
-      "sizeBytes": 0,
+      "sizeBytes": 103903,
       "builtAt": "2026-12-21T00:14:28.053Z",
-      "deployedAt": ""
+      "deployedAt": "2026-12-21T00:34:38.776Z"
     },
     {
       "id": 14,
