@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T21:14:58.582Z",
+  "updatedAt": "2026-12-21T21:42:48.154Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 54,
     "built": 0,
     "inProgress": 1,
-    "planned": 45
+    "planned": 44
   },
   "currentlyBuilding": {
     "id": 33,
@@ -681,7 +681,7 @@
     {
       "id": 56,
       "slug": "sandpile-avalanches",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "GitHub Pages",
       "liveUrl": "https://1nc0gn30.github.io/abelian-sandpile",
       "repoUrl": "https://github.com/1nc0gn30/sandpile-avalanches",
