@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T03:44:16.073Z",
+  "updatedAt": "2026-12-21T04:12:32.752Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 20,
     "built": 0,
-    "inProgress": 0,
-    "planned": 80
+    "inProgress": 1,
+    "planned": 79
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 21,
+    "slug": "numbers-stations-index",
+    "name": "Shortwave Conet Log",
+    "day": 7,
+    "startedAt": "2026-12-21T04:12:32.751Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -255,7 +261,7 @@
     {
       "id": 21,
       "slug": "numbers-stations-index",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Deno Deploy",
       "liveUrl": "https://shortwave-conet.deno.dev",
       "repoUrl": "https://github.com/1nc0gn30/numbers-stations-index",
