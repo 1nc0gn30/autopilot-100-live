@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T22:44:38.116Z",
+  "updatedAt": "2026-12-21T23:12:49.542Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 57,
     "built": 0,
     "inProgress": 1,
-    "planned": 42
+    "planned": 41
   },
   "currentlyBuilding": {
     "id": 33,
@@ -717,7 +717,7 @@
     {
       "id": 59,
       "slug": "ssh-wire-walkthrough",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Firebase Hosting",
       "liveUrl": "https://ssh-microscope.web.app",
       "repoUrl": "https://github.com/1nc0gn30/ssh-wire-walkthrough",
