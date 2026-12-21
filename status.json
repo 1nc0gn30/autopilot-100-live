@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T14:12:41.427Z",
+  "updatedAt": "2026-12-21T14:14:49.036Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 39,
+    "live": 40,
     "built": 0,
     "inProgress": 1,
     "planned": 59
@@ -501,14 +501,14 @@
     {
       "id": 41,
       "slug": "unicode-confusable-mirror",
-      "status": "In Progress",
+      "status": "Live",
       "host": "GitHub Pages",
-      "liveUrl": "https://1nc0gn30.github.io/homoglyph-lab",
+      "liveUrl": "https://1nc0gn30.github.io/unicode-confusable-mirror/",
       "repoUrl": "https://github.com/1nc0gn30/unicode-confusable-mirror",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 96655,
+      "builtAt": "2026-12-21T14:14:42.189Z",
+      "deployedAt": "2026-12-21T14:14:49.035Z"
     },
     {
       "id": 42,
