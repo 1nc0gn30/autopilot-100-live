@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T00:44:13.422Z",
+  "updatedAt": "2026-12-21T01:12:29.968Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 14,
     "built": 0,
-    "inProgress": 0,
-    "planned": 86
+    "inProgress": 1,
+    "planned": 85
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 15,
+    "slug": "brutalist-elevator-panel",
+    "name": "Floor 13 — Concrete Lift",
+    "day": 5,
+    "startedAt": "2026-12-21T01:12:29.967Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -183,7 +189,7 @@
     {
       "id": 15,
       "slug": "brutalist-elevator-panel",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Vercel",
       "liveUrl": "https://floor-13-lift.vercel.app",
       "repoUrl": "https://github.com/1nc0gn30/brutalist-elevator-panel",
