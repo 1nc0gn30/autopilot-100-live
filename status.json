@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T08:44:55.929Z",
+  "updatedAt": "2026-12-21T09:12:37.208Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 30,
     "built": 0,
-    "inProgress": 0,
-    "planned": 70
+    "inProgress": 1,
+    "planned": 69
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 31,
+    "slug": "morris-worm-1988",
+    "name": "11/02/1988 — The 99 Lines",
+    "day": 10,
+    "startedAt": "2026-12-21T09:12:37.206Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -375,7 +381,7 @@
     {
       "id": 31,
       "slug": "morris-worm-1988",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Cloudflare Pages",
       "liveUrl": "https://morris-worm-1988.pages.dev",
       "repoUrl": "https://github.com/1nc0gn30/morris-worm-1988",
