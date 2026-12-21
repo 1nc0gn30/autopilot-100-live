@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T16:12:43.249Z",
+  "updatedAt": "2026-12-21T16:15:38.810Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 43,
+    "live": 44,
     "built": 0,
     "inProgress": 1,
     "planned": 55
@@ -549,14 +549,14 @@
     {
       "id": 45,
       "slug": "split-flap-poetry-wall",
-      "status": "In Progress",
-      "host": "Cloudflare Pages",
-      "liveUrl": "https://solari-split-flap.pages.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/split-flap-poetry-wall/",
       "repoUrl": "https://github.com/1nc0gn30/split-flap-poetry-wall",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 90368,
+      "builtAt": "2026-12-21T16:15:32.016Z",
+      "deployedAt": "2026-12-21T16:15:38.809Z"
     },
     {
       "id": 46,
