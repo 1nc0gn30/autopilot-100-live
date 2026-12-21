@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T14:42:41.923Z",
+  "updatedAt": "2026-12-21T14:45:02.257Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 40,
+    "live": 41,
     "built": 0,
     "inProgress": 1,
     "planned": 58
@@ -513,14 +513,14 @@
     {
       "id": 42,
       "slug": "fidonet-1984-bulletin",
-      "status": "In Progress",
-      "host": "Deno Deploy",
-      "liveUrl": "https://fidonet-1984.deno.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/fidonet-1984-bulletin/",
       "repoUrl": "https://github.com/1nc0gn30/fidonet-1984-bulletin",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 99978,
+      "builtAt": "2026-12-21T14:44:54.953Z",
+      "deployedAt": "2026-12-21T14:45:02.256Z"
     },
     {
       "id": 43,
