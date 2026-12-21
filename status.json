@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T15:12:42.377Z",
+  "updatedAt": "2026-12-21T15:14:27.512Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 41,
+    "live": 42,
     "built": 0,
     "inProgress": 1,
     "planned": 57
@@ -525,14 +525,14 @@
     {
       "id": 43,
       "slug": "ant-pheromone-bakery",
-      "status": "In Progress",
-      "host": "Firebase Hosting",
-      "liveUrl": "https://leafcutter-trail.web.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/ant-pheromone-bakery/",
       "repoUrl": "https://github.com/1nc0gn30/ant-pheromone-bakery",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 77748,
+      "builtAt": "2026-12-21T15:14:20.577Z",
+      "deployedAt": "2026-12-21T15:14:27.511Z"
     },
     {
       "id": 44,
