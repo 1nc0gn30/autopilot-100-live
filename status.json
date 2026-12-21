@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T05:42:34.104Z",
+  "updatedAt": "2026-12-21T05:44:16.686Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 23,
+    "live": 24,
     "built": 0,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 76
   },
-  "currentlyBuilding": {
-    "id": 24,
-    "slug": "pendulum-harmonograph",
-    "name": "Victorian Harmonograph",
-    "day": 8,
-    "startedAt": "2026-12-21T05:42:34.102Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -297,14 +291,14 @@
     {
       "id": 24,
       "slug": "pendulum-harmonograph",
-      "status": "In Progress",
-      "host": "Netlify",
-      "liveUrl": "https://victorian-harmonograph.netlify.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/pendulum-harmonograph/",
       "repoUrl": "https://github.com/1nc0gn30/pendulum-harmonograph",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 83023,
+      "builtAt": "2026-12-21T05:44:10.169Z",
+      "deployedAt": "2026-12-21T05:44:16.685Z"
     },
     {
       "id": 25,
