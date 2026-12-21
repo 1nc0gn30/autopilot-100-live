@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T03:14:43.311Z",
+  "updatedAt": "2026-12-21T03:42:32.290Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 19,
     "built": 0,
-    "inProgress": 0,
-    "planned": 81
+    "inProgress": 1,
+    "planned": 80
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 20,
+    "slug": "kinetic-type-tunnel",
+    "name": "Baseline Shift Tunnel",
+    "day": 7,
+    "startedAt": "2026-12-21T03:42:32.289Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -243,7 +249,7 @@
     {
       "id": 20,
       "slug": "kinetic-type-tunnel",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "GitHub Pages",
       "liveUrl": "https://1nc0gn30.github.io/baseline-shift-tunnel",
       "repoUrl": "https://github.com/1nc0gn30/kinetic-type-tunnel",
