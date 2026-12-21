@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T17:42:44.582Z",
+  "updatedAt": "2026-12-21T17:44:41.971Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 46,
+    "live": 47,
     "built": 0,
     "inProgress": 1,
     "planned": 52
@@ -585,14 +585,14 @@
     {
       "id": 48,
       "slug": "project-toto-punchcard",
-      "status": "In Progress",
-      "host": "Surge.sh",
-      "liveUrl": "https://jacquard-80.surge.sh",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/project-toto-punchcard/",
       "repoUrl": "https://github.com/1nc0gn30/project-toto-punchcard",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 83433,
+      "builtAt": "2026-12-21T17:44:35.836Z",
+      "deployedAt": "2026-12-21T17:44:41.970Z"
     },
     {
       "id": 49,
