@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T06:44:20.551Z",
+  "updatedAt": "2026-12-21T07:12:35.492Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 26,
     "built": 0,
-    "inProgress": 0,
-    "planned": 74
+    "inProgress": 1,
+    "planned": 73
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 27,
+    "slug": "isometric-brutal-courtyard",
+    "name": "Brutalist Rain Courtyard",
+    "day": 9,
+    "startedAt": "2026-12-21T07:12:35.491Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -327,7 +333,7 @@
     {
       "id": 27,
       "slug": "isometric-brutal-courtyard",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Vercel",
       "liveUrl": "https://brutalist-courtyard.vercel.app",
       "repoUrl": "https://github.com/1nc0gn30/isometric-brutal-courtyard",
