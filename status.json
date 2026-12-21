@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T02:12:30.890Z",
+  "updatedAt": "2026-12-21T02:14:49.020Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 16,
+    "live": 17,
     "built": 0,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 83
   },
-  "currentlyBuilding": {
-    "id": 17,
-    "slug": "volumetric-fog-archive",
-    "name": "Cloud Chamber #04",
-    "day": 6,
-    "startedAt": "2026-12-21T02:12:30.889Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -213,14 +207,14 @@
     {
       "id": 17,
       "slug": "volumetric-fog-archive",
-      "status": "In Progress",
-      "host": "Cloudflare Pages",
-      "liveUrl": "https://cloud-chamber-04.pages.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/volumetric-fog-archive/",
       "repoUrl": "https://github.com/1nc0gn30/volumetric-fog-archive",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 102748,
+      "builtAt": "2026-12-21T02:14:43.109Z",
+      "deployedAt": "2026-12-21T02:14:49.019Z"
     },
     {
       "id": 18,
