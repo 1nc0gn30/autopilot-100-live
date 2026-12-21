@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T02:45:38.355Z",
+  "updatedAt": "2026-12-21T03:12:31.830Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 18,
     "built": 0,
-    "inProgress": 0,
-    "planned": 82
+    "inProgress": 1,
+    "planned": 81
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 19,
+    "slug": "french-decimal-time",
+    "name": "10-Hour Republican Clock",
+    "day": 6,
+    "startedAt": "2026-12-21T03:12:31.829Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -231,7 +237,7 @@
     {
       "id": 19,
       "slug": "french-decimal-time",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Surge.sh",
       "liveUrl": "https://decimal-clock.surge.sh",
       "repoUrl": "https://github.com/1nc0gn30/french-decimal-time",
