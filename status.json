@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T10:45:33.081Z",
+  "updatedAt": "2026-12-21T11:12:38.907Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 33,
     "built": 0,
     "inProgress": 1,
-    "planned": 66
+    "planned": 65
   },
   "currentlyBuilding": {
     "id": 33,
@@ -429,7 +429,7 @@
     {
       "id": 35,
       "slug": "cidr-carver",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Netlify",
       "liveUrl": "https://cidr-carver.netlify.app",
       "repoUrl": "https://github.com/1nc0gn30/cidr-carver",
