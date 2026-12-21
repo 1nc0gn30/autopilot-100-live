@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T19:42:46.334Z",
+  "updatedAt": "2026-12-21T19:44:46.399Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 50,
+    "live": 51,
     "built": 0,
     "inProgress": 1,
     "planned": 48
@@ -633,14 +633,14 @@
     {
       "id": 52,
       "slug": "elf-section-explorer",
-      "status": "In Progress",
-      "host": "Vercel",
-      "liveUrl": "https://elf64-map.vercel.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/elf-section-explorer/",
       "repoUrl": "https://github.com/1nc0gn30/elf-section-explorer",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 92257,
+      "builtAt": "2026-12-21T19:44:39.790Z",
+      "deployedAt": "2026-12-21T19:44:46.397Z"
     },
     {
       "id": 53,
