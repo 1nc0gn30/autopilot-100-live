@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T08:42:36.792Z",
+  "updatedAt": "2026-12-21T08:44:55.929Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 29,
+    "live": 30,
     "built": 0,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 70
   },
-  "currentlyBuilding": {
-    "id": 30,
-    "slug": "living-typewriter-ghost",
-    "name": "Marginalia Desk",
-    "day": 10,
-    "startedAt": "2026-12-21T08:42:36.791Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -369,14 +363,14 @@
     {
       "id": 30,
       "slug": "living-typewriter-ghost",
-      "status": "In Progress",
-      "host": "Surge.sh",
-      "liveUrl": "https://marginalia-desk.surge.sh",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/living-typewriter-ghost/",
       "repoUrl": "https://github.com/1nc0gn30/living-typewriter-ghost",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 87588,
+      "builtAt": "2026-12-21T08:44:49.589Z",
+      "deployedAt": "2026-12-21T08:44:55.928Z"
     },
     {
       "id": 31,
