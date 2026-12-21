@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T12:12:39.755Z",
+  "updatedAt": "2026-12-21T12:15:55.410Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 35,
+    "live": 36,
     "built": 0,
     "inProgress": 1,
     "planned": 63
@@ -453,14 +453,14 @@
     {
       "id": 37,
       "slug": "micro-interaction-reel",
-      "status": "In Progress",
-      "host": "Vercel",
-      "liveUrl": "https://120ms-manifesto.vercel.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/micro-interaction-reel/",
       "repoUrl": "https://github.com/1nc0gn30/micro-interaction-reel",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 107713,
+      "builtAt": "2026-12-21T12:15:48.445Z",
+      "deployedAt": "2026-12-21T12:15:55.409Z"
     },
     {
       "id": 38,
