@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T04:14:48.368Z",
+  "updatedAt": "2026-12-21T04:42:33.215Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 21,
     "built": 0,
-    "inProgress": 0,
-    "planned": 79
+    "inProgress": 1,
+    "planned": 78
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 22,
+    "slug": "svg-path-surgeon",
+    "name": "SVG Path Command Surgeon",
+    "day": 7,
+    "startedAt": "2026-12-21T04:42:33.214Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -267,7 +273,7 @@
     {
       "id": 22,
       "slug": "svg-path-surgeon",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Vercel",
       "liveUrl": "https://svg-surgeon.vercel.app",
       "repoUrl": "https://github.com/1nc0gn30/svg-path-surgeon",
