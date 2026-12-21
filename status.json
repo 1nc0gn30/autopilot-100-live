@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T17:12:44.134Z",
+  "updatedAt": "2026-12-21T17:15:10.835Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 45,
+    "live": 46,
     "built": 0,
     "inProgress": 1,
     "planned": 53
@@ -573,14 +573,14 @@
     {
       "id": 47,
       "slug": "pointcloud-monument-walk",
-      "status": "In Progress",
+      "status": "Live",
       "host": "GitHub Pages",
-      "liveUrl": "https://1nc0gn30.github.io/lidar-fossil-quarry",
+      "liveUrl": "https://1nc0gn30.github.io/pointcloud-monument-walk/",
       "repoUrl": "https://github.com/1nc0gn30/pointcloud-monument-walk",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 98023,
+      "builtAt": "2026-12-21T17:15:04.085Z",
+      "deployedAt": "2026-12-21T17:15:10.834Z"
     },
     {
       "id": 48,
