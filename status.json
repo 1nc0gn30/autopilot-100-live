@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T20:46:09.238Z",
+  "updatedAt": "2026-12-21T21:12:47.695Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 53,
     "built": 0,
     "inProgress": 1,
-    "planned": 46
+    "planned": 45
   },
   "currentlyBuilding": {
     "id": 33,
@@ -669,7 +669,7 @@
     {
       "id": 55,
       "slug": "aspect-ratio-safe-zone",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Deno Deploy",
       "liveUrl": "https://safe-zone-overlay.deno.dev",
       "repoUrl": "https://github.com/1nc0gn30/aspect-ratio-safe-zone",
