@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T13:42:41.041Z",
+  "updatedAt": "2026-12-21T13:45:10.286Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 38,
+    "live": 39,
     "built": 0,
     "inProgress": 1,
     "planned": 60
@@ -489,14 +489,14 @@
     {
       "id": 40,
       "slug": "paper-fold-origami-3d",
-      "status": "In Progress",
-      "host": "Netlify",
-      "liveUrl": "https://miura-ori-fold.netlify.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/paper-fold-origami-3d/",
       "repoUrl": "https://github.com/1nc0gn30/paper-fold-origami-3d",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 89760,
+      "builtAt": "2026-12-21T13:45:03.057Z",
+      "deployedAt": "2026-12-21T13:45:10.285Z"
     },
     {
       "id": 41,
