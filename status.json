@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T12:15:55.410Z",
+  "updatedAt": "2026-12-21T12:42:40.174Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 36,
     "built": 0,
     "inProgress": 1,
-    "planned": 63
+    "planned": 62
   },
   "currentlyBuilding": {
     "id": 33,
@@ -465,7 +465,7 @@
     {
       "id": 38,
       "slug": "screaming-teapot-museum",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Surge.sh",
       "liveUrl": "https://infinite-hold-music.surge.sh",
       "repoUrl": "https://github.com/1nc0gn30/screaming-teapot-museum",
