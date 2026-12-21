@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T09:44:56.025Z",
+  "updatedAt": "2026-12-21T10:12:38.044Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 32,
     "built": 0,
-    "inProgress": 0,
-    "planned": 68
+    "inProgress": 1,
+    "planned": 67
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 33,
+    "slug": "glass-caustics-pool",
+    "name": "Caustic Bathhouse",
+    "day": 11,
+    "startedAt": "2026-12-21T10:12:38.042Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -399,7 +405,7 @@
     {
       "id": 33,
       "slug": "glass-caustics-pool",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Firebase Hosting",
       "liveUrl": "https://caustic-bathhouse.web.app",
       "repoUrl": "https://github.com/1nc0gn30/glass-caustics-pool",
