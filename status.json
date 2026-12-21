@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T07:42:35.941Z",
+  "updatedAt": "2026-12-21T07:44:12.191Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 27,
+    "live": 28,
     "built": 0,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 72
   },
-  "currentlyBuilding": {
-    "id": 28,
-    "slug": "border-radius-blob-lab",
-    "name": "Optical Corner Aligner",
-    "day": 9,
-    "startedAt": "2026-12-21T07:42:35.940Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -345,14 +339,14 @@
     {
       "id": 28,
       "slug": "border-radius-blob-lab",
-      "status": "In Progress",
+      "status": "Live",
       "host": "GitHub Pages",
-      "liveUrl": "https://1nc0gn30.github.io/optical-corner-aligner",
+      "liveUrl": "https://1nc0gn30.github.io/border-radius-blob-lab/",
       "repoUrl": "https://github.com/1nc0gn30/border-radius-blob-lab",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 83771,
+      "builtAt": "2026-12-21T07:44:05.733Z",
+      "deployedAt": "2026-12-21T07:44:12.189Z"
     },
     {
       "id": 29,
