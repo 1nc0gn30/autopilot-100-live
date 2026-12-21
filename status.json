@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T10:12:38.044Z",
+  "updatedAt": "2026-12-21T10:42:38.502Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 32,
     "built": 0,
     "inProgress": 1,
-    "planned": 67
+    "planned": 66
   },
   "currentlyBuilding": {
     "id": 33,
@@ -417,7 +417,7 @@
     {
       "id": 34,
       "slug": "polyrhythm-pendulum-arc",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "GitHub Pages",
       "liveUrl": "https://1nc0gn30.github.io/euler-polyrhythm-arc",
       "repoUrl": "https://github.com/1nc0gn30/polyrhythm-pendulum-arc",
