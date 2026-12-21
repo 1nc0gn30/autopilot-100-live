@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T01:14:37.811Z",
+  "updatedAt": "2026-12-21T01:42:30.391Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 15,
     "built": 0,
-    "inProgress": 0,
-    "planned": 85
+    "inProgress": 1,
+    "planned": 84
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 16,
+    "slug": "cron-human-timeline",
+    "name": "Crontab Collision Radar",
+    "day": 5,
+    "startedAt": "2026-12-21T01:42:30.390Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -195,7 +201,7 @@
     {
       "id": 16,
       "slug": "cron-human-timeline",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Firebase Hosting",
       "liveUrl": "https://cron-radar.web.app",
       "repoUrl": "https://github.com/1nc0gn30/cron-human-timeline",
