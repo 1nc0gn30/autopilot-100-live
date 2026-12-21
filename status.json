@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T13:12:40.615Z",
+  "updatedAt": "2026-12-21T13:14:23.163Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 37,
+    "live": 38,
     "built": 0,
     "inProgress": 1,
     "planned": 61
@@ -477,14 +477,14 @@
     {
       "id": 39,
       "slug": "asn-peering-crossroad",
-      "status": "In Progress",
-      "host": "Cloudflare Pages",
-      "liveUrl": "https://ixp-crossroad.pages.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/asn-peering-crossroad/",
       "repoUrl": "https://github.com/1nc0gn30/asn-peering-crossroad",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 75308,
+      "builtAt": "2026-12-21T13:14:16.901Z",
+      "deployedAt": "2026-12-21T13:14:23.162Z"
     },
     {
       "id": 40,
