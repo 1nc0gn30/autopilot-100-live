@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T20:42:47.235Z",
+  "updatedAt": "2026-12-21T20:46:09.238Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 52,
+    "live": 53,
     "built": 0,
     "inProgress": 1,
     "planned": 46
@@ -657,14 +657,14 @@
     {
       "id": 54,
       "slug": "orbital-lagrange-drift",
-      "status": "In Progress",
-      "host": "Cloudflare Pages",
-      "liveUrl": "https://lagrange-drift.pages.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/orbital-lagrange-drift/",
       "repoUrl": "https://github.com/1nc0gn30/orbital-lagrange-drift",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 82633,
+      "builtAt": "2026-12-21T20:46:02.833Z",
+      "deployedAt": "2026-12-21T20:46:09.237Z"
     },
     {
       "id": 55,
