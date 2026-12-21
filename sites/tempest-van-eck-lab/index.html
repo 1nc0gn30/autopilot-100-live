@@ -1,0 +1,2807 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Van Eck PHREAK Radio — Declassified TEMPEST &amp; CRT Emanation Lab</title>
+  <meta name="description" content="Tune a simulated AM dial across historical raster scanlines, inspect declassified NSA NACSIM 5000 timelines, and explore Wim van Eck's 1985 CRT eavesdropping paper with live Web Audio static and EM shielding physics." />
+  <meta name="keywords" content="Van Eck phreaking, TEMPEST, NACSIM 5000, Wim van Eck 1985, CRT eavesdropping, electromagnetic shielding, Red Black architecture, Soft Tempest, SIGINT history" />
+  <meta name="author" content="Neal Frazier Tech (@1nc0gn30)" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://1nc0gn30.github.io/tempest-van-eck-lab/" />
+
+  <!-- OpenGraph -->
+  <meta property="og:title" content="Van Eck PHREAK Radio — Declassified TEMPEST &amp; CRT Emanation Lab" />
+  <meta property="og:description" content="Tune a simulated AM dial across historical raster scanlines, synthesize Web Audio heterodyne static, and inspect declassified NSA NACSIM 5000 timelines." />
+  <meta property="og:url" content="https://1nc0gn30.github.io/tempest-van-eck-lab/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Van Eck PHREAK Radio" />
+  <meta property="og:image" content="https://1nc0gn30.github.io/tempest-van-eck-lab/og-image.png" />
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:site" content="@1nc0gn30" />
+  <meta name="twitter:creator" content="@1nc0gn30" />
+  <meta name="twitter:title" content="Van Eck PHREAK Radio — TEMPEST &amp; CRT Emanation Lab" />
+  <meta name="twitter:description" content="Interactive CRT phosphor raster simulator, Web Audio AM static receiver, and declassified NSA NACSIM 5000 timeline explorer." />
+  <meta name="twitter:image" content="https://1nc0gn30.github.io/tempest-van-eck-lab/og-image.png" />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Schema.org JSON-LD @graph -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "Van Eck PHREAK Radio",
+        "url": "https://1nc0gn30.github.io/tempest-van-eck-lab/",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Web Browser",
+        "description": "Interactive browser-based simulation of Wim van Eck's 1985 CRT electromagnetic eavesdropping research, featuring a phosphor raster canvas, Web Audio AM static synthesizer, EM shielding skin-depth calculator, and declassified NSA NACSIM 5000 timeline.",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "currency": "USD"
+        },
+        "creator": {
+          "@type": "Person",
+          "name": "Neal Frazier",
+          "alternateName": "1nc0gn30",
+          "url": "https://www.nealfrazier.tech/autopilot-100"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "Neal Frazier Tech • NullAI Platform",
+          "url": "https://nullai.tech"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is Van Eck phreaking?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Van Eck phreaking is the interception of electromagnetic radiation emitted by video displays, cables, and electronics to reconstruct the image shown on screen from a distance. It is named after Dutch researcher Wim van Eck, who published the first unclassified proof-of-concept paper in Computers & Security in 1985."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is NSA NACSIM 5000 (TEMPEST)?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "NACSIM 5000, later superseded by NSTISSAM TEMPEST/1-92, is the U.S. government specification defining standards for limiting compromising electromagnetic emanations from classified information processing equipment using Red/Black separation, filtering, and physical shielding."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Does Van Eck phreaking work on modern LCD or HDMI displays?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, though the physical mechanism differs from CRT electron beams. Researchers like Markus Kuhn (2004) demonstrated that flat-panel LCD displays and digital video interfaces such as DVI/HDMI emit compromising high-frequency harmonics driven by differential signaling transitions and pixel clock timing."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --bg-void: #060807;
+      --bg-panel: #0b0f0c;
+      --bg-panel-elev: #101612;
+      --bg-bezel: #141b16;
+      --line: rgba(88, 255, 146, 0.16);
+      --line-strong: rgba(88, 255, 146, 0.36);
+      --line-amber: rgba(255, 176, 32, 0.34);
+
+      --ink: #e7efe9;
+      --ink-muted: #93a699;
+      --ink-dim: #5e7264;
+
+      --phosphor: #35ff82;
+      --phosphor-soft: rgba(53, 255, 130, 0.14);
+      --amber: #ffb020;
+      --amber-soft: rgba(255, 176, 32, 0.14);
+      --red-sig: #ff4d4d;
+      --red-soft: rgba(255, 77, 77, 0.14);
+
+      --font-display: 'Syne', sans-serif;
+      --font-body: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+      --radius-sm: 6px;
+      --radius-md: 12px;
+      --radius-lg: 18px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background-color: var(--bg-void);
+      color: var(--ink);
+      font-family: var(--font-body);
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100vh;
+      overflow-x: hidden;
+      background:
+        radial-gradient(circle at 18% 0%, rgba(53, 255, 130, 0.06), transparent 44%),
+        radial-gradient(circle at 86% 12%, rgba(255, 176, 32, 0.05), transparent 40%),
+        linear-gradient(180deg, #050706 0%, #070a08 55%, #050605 100%);
+      line-height: 1.55;
+    }
+
+    /* Subtle global RF grid backdrop */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background-image:
+        linear-gradient(rgba(53, 255, 130, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(53, 255, 130, 0.025) 1px, transparent 1px);
+      background-size: 48px 48px;
+      mask-image: radial-gradient(circle at 50% 25%, #000 35%, transparent 88%);
+      -webkit-mask-image: radial-gradient(circle at 50% 25%, #000 35%, transparent 88%);
+    }
+
+    .app-shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 0 20px 64px;
+    }
+
+    /* Skip link */
+    .skip-link {
+      position: absolute;
+      left: -9999px;
+      top: 8px;
+      background: var(--phosphor);
+      color: #050806;
+      padding: 10px 16px;
+      font-family: var(--font-mono);
+      font-weight: 700;
+      border-radius: var(--radius-sm);
+      z-index: 100;
+    }
+    .skip-link:focus {
+      left: 16px;
+    }
+
+    /* Header */
+    .topbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+      position: sticky;
+      top: 0;
+      background: rgba(6, 8, 7, 0.9);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      z-index: 40;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      min-width: 0;
+    }
+
+    .brand-mark {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line-strong);
+      background: linear-gradient(135deg, rgba(53, 255, 130, 0.14), rgba(11, 15, 12, 0.95));
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+      box-shadow: 0 0 20px rgba(53, 255, 130, 0.12) inset;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+    }
+
+    .brand-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 1.15rem;
+      letter-spacing: 0.02em;
+      color: var(--ink);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .brand-sub {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      color: var(--ink-muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    .topbar-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .classification-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--amber);
+      background: var(--amber-soft);
+      border: 1px solid var(--line-amber);
+      padding: 6px 10px;
+      border-radius: 999px;
+    }
+
+    .status-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--amber);
+      box-shadow: 0 0 8px var(--amber);
+      animation: pulse-dot 2s infinite ease-in-out;
+    }
+
+    .status-dot.live {
+      background: var(--phosphor);
+      box-shadow: 0 0 10px var(--phosphor);
+    }
+
+    @keyframes pulse-dot {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.85); }
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    .nav-links a {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--ink-muted);
+      text-decoration: none;
+      padding: 8px 10px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.16s, border-color 0.16s, background 0.16s;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--phosphor);
+      border-color: var(--line);
+      background: rgba(53, 255, 130, 0.06);
+      outline: none;
+    }
+
+    /* Buttons */
+    button, .btn {
+      font-family: var(--font-mono);
+      cursor: pointer;
+      border: 1px solid var(--line-strong);
+      background: var(--bg-panel-elev);
+      color: var(--ink);
+      border-radius: var(--radius-sm);
+      min-height: 44px;
+      padding: 8px 14px;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      transition: background 0.16s, border-color 0.16s, color 0.16s, transform 0.08s;
+      text-decoration: none;
+    }
+
+    button:hover, .btn:hover {
+      border-color: var(--phosphor);
+      color: var(--phosphor);
+      background: rgba(53, 255, 130, 0.08);
+    }
+
+    button:active, .btn:active {
+      transform: translateY(1px);
+    }
+
+    button:focus-visible, .btn:focus-visible, input:focus-visible, select:focus-visible {
+      outline: 2px solid var(--phosphor);
+      outline-offset: 2px;
+    }
+
+    .btn-primary {
+      background: var(--phosphor);
+      color: #050906;
+      border-color: var(--phosphor);
+      font-weight: 700;
+    }
+
+    .btn-primary:hover {
+      background: #5eff9a;
+      color: #030604;
+      border-color: #5eff9a;
+    }
+
+    .btn-amber {
+      border-color: var(--line-amber);
+      color: var(--amber);
+      background: var(--amber-soft);
+    }
+
+    .btn-amber:hover {
+      border-color: var(--amber);
+      color: #ffe09e;
+      background: rgba(255, 176, 32, 0.22);
+    }
+
+    /* Hero intro */
+    .hero {
+      padding: 36px 0 26px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.35fr) minmax(0, 0.9fr);
+      gap: 28px;
+      align-items: end;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .eyebrow {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--phosphor);
+      margin: 0 0 10px;
+    }
+
+    h1 {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: clamp(2.1rem, 4.4vw, 3.55rem);
+      line-height: 1.02;
+      letter-spacing: -0.025em;
+      margin: 0 0 14px;
+      color: var(--ink);
+    }
+
+    h1 .accent {
+      color: var(--phosphor);
+      text-shadow: 0 0 28px rgba(53, 255, 130, 0.28);
+    }
+
+    .hero-copy {
+      font-size: 1.02rem;
+      color: var(--ink-muted);
+      max-width: 64ch;
+      margin: 0;
+    }
+
+    .hero-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .meta-tile {
+      border: 1px solid var(--line);
+      background: rgba(11, 15, 12, 0.85);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    .meta-label {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink-dim);
+      margin-bottom: 4px;
+    }
+
+    .meta-val {
+      font-family: var(--font-mono);
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .meta-val.amber { color: var(--amber); }
+    .meta-val.green { color: var(--phosphor); }
+
+    /* Main Workstation Grid */
+    .workstation {
+      margin-top: 24px;
+      display: grid;
+      grid-template-columns: minmax(0, 1.45fr) minmax(320px, 0.95fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .panel {
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, 0.45);
+    }
+
+    .panel-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--line);
+      background: rgba(16, 22, 18, 0.72);
+    }
+
+    .panel-title {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--ink);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .panel-badge {
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      padding: 3px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--line);
+      color: var(--ink-muted);
+      background: rgba(6, 8, 7, 0.75);
+    }
+
+    .panel-badge.locked {
+      color: var(--phosphor);
+      border-color: var(--line-strong);
+      background: var(--phosphor-soft);
+    }
+
+    .panel-badge.weak {
+      color: var(--amber);
+      border-color: var(--line-amber);
+      background: var(--amber-soft);
+    }
+
+    .panel-badge.lost {
+      color: var(--red-sig);
+      border-color: rgba(255, 77, 77, 0.35);
+      background: var(--red-soft);
+    }
+
+    /* CRT Bezel & Canvas */
+    .crt-bezel {
+      padding: 14px;
+      background:
+        linear-gradient(145deg, #161e18, #0c100d);
+      border-bottom: 1px solid var(--line);
+    }
+
+    .crt-frame {
+      position: relative;
+      width: 100%;
+      aspect-ratio: 16 / 10;
+      background: #020403;
+      border-radius: 14px;
+      overflow: hidden;
+      border: 2px solid #1f2b23;
+      box-shadow:
+        inset 0 0 54px rgba(0, 0, 0, 0.9),
+        0 0 0 1px rgba(53, 255, 130, 0.16);
+    }
+
+    #crtCanvas {
+      display: block;
+      width: 100%;
+      height: 100%;
+      image-rendering: pixelated;
+    }
+
+    /* Scanline + Vignette Overlay */
+    .crt-overlay {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background:
+        repeating-linear-gradient(
+          0deg,
+          rgba(0, 0, 0, 0.24) 0px,
+          rgba(0, 0, 0, 0.24) 1px,
+          transparent 1px,
+          transparent 3px
+        ),
+        radial-gradient(circle at 50% 50%, transparent 56%, rgba(0, 0, 0, 0.72) 100%);
+    }
+
+    .crt-glare {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+      background: linear-gradient(125deg, rgba(255, 255, 255, 0.045) 0%, transparent 32%, transparent 72%, rgba(53, 255, 130, 0.03) 100%);
+    }
+
+    .crt-hud-top {
+      position: absolute;
+      top: 10px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      letter-spacing: 0.06em;
+      color: rgba(231, 239, 233, 0.88);
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+    }
+
+    .crt-hud-bottom {
+      position: absolute;
+      bottom: 10px;
+      left: 12px;
+      right: 12px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      pointer-events: none;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      color: rgba(231, 239, 233, 0.8);
+      text-shadow: 0 1px 4px rgba(0, 0, 0, 0.95);
+    }
+
+    /* Spectrum Analyzer */
+    .spectrum-wrap {
+      padding: 12px 14px 14px;
+      background: #080b09;
+    }
+
+    .spectrum-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      font-family: var(--font-mono);
+      font-size: 0.68rem;
+      color: var(--ink-muted);
+    }
+
+    #spectrumCanvas {
+      display: block;
+      width: 100%;
+      height: 150px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line);
+      background: #040605;
+      cursor: crosshair;
+      touch-action: none;
+    }
+
+    .spectrum-scale {
+      display: flex;
+      justify-content: space-between;
+      font-family: var(--font-mono);
+      font-size: 0.64rem;
+      color: var(--ink-dim);
+      margin-top: 5px;
+    }
+
+    /* Intercepted Signal Summary */
+    .signal-brief {
+      padding: 14px 16px 16px;
+      border-top: 1px solid var(--line);
+      background: var(--bg-panel-elev);
+    }
+
+    .signal-brief-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .signal-brief-title {
+      font-family: var(--font-display);
+      font-size: 1.15rem;
+      font-weight: 700;
+      margin: 0;
+      color: var(--ink);
+    }
+
+    .signal-brief-freq {
+      font-family: var(--font-mono);
+      font-size: 0.76rem;
+      color: var(--phosphor);
+    }
+
+    .signal-brief-text {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin: 0;
+    }
+
+    /* Right Control Deck */
+    .controls-body {
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .freq-display {
+      border: 1px solid var(--line-strong);
+      background: #050806;
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      box-shadow: inset 0 0 24px rgba(53, 255, 130, 0.08);
+    }
+
+    .freq-readout {
+      font-family: var(--font-mono);
+      font-size: clamp(1.7rem, 2.8vw, 2.2rem);
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--phosphor);
+      line-height: 1;
+      text-shadow: 0 0 18px rgba(53, 255, 130, 0.35);
+    }
+
+    .freq-unit {
+      font-size: 0.88rem;
+      color: var(--ink-muted);
+      margin-left: 4px;
+      font-weight: 500;
+    }
+
+    .signal-meter {
+      text-align: right;
+      font-family: var(--font-mono);
+    }
+
+    .signal-dbm {
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--amber);
+    }
+
+    .signal-snr {
+      font-size: 0.68rem;
+      color: var(--ink-dim);
+      margin-top: 2px;
+    }
+
+    /* S-Meter bar */
+    .s-meter {
+      display: grid;
+      grid-template-columns: repeat(16, 1fr);
+      gap: 3px;
+      height: 10px;
+    }
+
+    .s-seg {
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.08);
+      transition: background 0.1s;
+    }
+
+    .s-seg.on-green { background: var(--phosphor); box-shadow: 0 0 6px rgba(53, 255, 130, 0.5); }
+    .s-seg.on-amber { background: var(--amber); box-shadow: 0 0 6px rgba(255, 176, 32, 0.5); }
+    .s-seg.on-red { background: var(--red-sig); box-shadow: 0 0 6px rgba(255, 77, 77, 0.5); }
+
+    /* Sliders */
+    .control-group {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .control-label-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .control-val {
+      color: var(--ink);
+      font-weight: 600;
+    }
+
+    input[type="range"] {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 36px;
+      background: transparent;
+      cursor: pointer;
+    }
+
+    input[type="range"]::-webkit-slider-runnable-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #1a241d;
+      border: 1px solid var(--line);
+    }
+
+    input[type="range"]::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      height: 22px;
+      width: 16px;
+      border-radius: 4px;
+      background: var(--phosphor);
+      border: 2px solid #040705;
+      margin-top: -8px;
+      box-shadow: 0 0 10px rgba(53, 255, 130, 0.55);
+    }
+
+    input[type="range"]::-moz-range-track {
+      height: 8px;
+      border-radius: 999px;
+      background: #1a241d;
+      border: 1px solid var(--line);
+    }
+
+    input[type="range"]::-moz-range-thumb {
+      height: 22px;
+      width: 16px;
+      border-radius: 4px;
+      background: var(--phosphor);
+      border: 2px solid #040705;
+      box-shadow: 0 0 10px rgba(53, 255, 130, 0.55);
+    }
+
+    .fine-row {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .fine-row button {
+      padding: 6px 8px;
+      font-size: 0.72rem;
+    }
+
+    .two-col-controls {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+
+    .pill-group {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .pill-btn {
+      min-height: 44px;
+      padding: 6px 8px;
+      font-size: 0.7rem;
+      background: #0c110e;
+      border: 1px solid var(--line);
+      color: var(--ink-muted);
+    }
+
+    .pill-btn.active {
+      background: var(--phosphor-soft);
+      border-color: var(--phosphor);
+      color: var(--phosphor);
+    }
+
+    .shield-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 6px;
+    }
+
+    .shield-btn {
+      min-height: 44px;
+      padding: 8px 10px;
+      text-align: left;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 2px;
+      background: #0c110e;
+      border: 1px solid var(--line);
+    }
+
+    .shield-btn .s-name {
+      font-size: 0.7rem;
+      color: var(--ink);
+    }
+
+    .shield-btn .s-loss {
+      font-size: 0.64rem;
+      color: var(--ink-dim);
+    }
+
+    .shield-btn.active {
+      border-color: var(--amber);
+      background: var(--amber-soft);
+    }
+
+    .shield-btn.active .s-name {
+      color: var(--amber);
+    }
+
+    .audio-bar {
+      display: grid;
+      grid-template-columns: 1.2fr 1fr;
+      gap: 10px;
+      align-items: center;
+      padding-top: 8px;
+      border-top: 1px solid var(--line);
+    }
+
+    /* Preset strip */
+    .presets-section {
+      margin-top: 20px;
+    }
+
+    .presets-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin-top: 12px;
+    }
+
+    .preset-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 4px;
+      min-height: 76px;
+    }
+
+    .preset-card:hover {
+      border-color: var(--phosphor);
+      background: rgba(53, 255, 130, 0.06);
+    }
+
+    .preset-card.active {
+      border-color: var(--phosphor);
+      background: var(--phosphor-soft);
+      box-shadow: 0 0 18px rgba(53, 255, 130, 0.12);
+    }
+
+    .preset-top {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+    }
+
+    .preset-freq {
+      color: var(--phosphor);
+      font-weight: 700;
+    }
+
+    .preset-year {
+      color: var(--amber);
+    }
+
+    .preset-name {
+      font-family: var(--font-body);
+      font-size: 0.85rem;
+      font-weight: 600;
+      color: var(--ink);
+    }
+
+    .preset-sub {
+      font-family: var(--font-mono);
+      font-size: 0.65rem;
+      color: var(--ink-dim);
+    }
+
+    /* Section spacing */
+    .section {
+      margin-top: 44px;
+      padding-top: 28px;
+      border-top: 1px solid var(--line);
+    }
+
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    h2 {
+      font-family: var(--font-display);
+      font-size: clamp(1.5rem, 2.8vw, 2.15rem);
+      font-weight: 800;
+      margin: 4px 0 0;
+      letter-spacing: -0.02em;
+    }
+
+    .filter-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .filter-btn.active {
+      background: var(--phosphor-soft);
+      border-color: var(--phosphor);
+      color: var(--phosphor);
+    }
+
+    /* Timeline & Dossier */
+    .timeline-layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+      gap: 20px;
+      align-items: start;
+    }
+
+    .timeline-list {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .timeline-item {
+      width: 100%;
+      text-align: left;
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px 16px;
+      display: grid;
+      grid-template-columns: 74px minmax(0, 1fr) auto;
+      gap: 12px;
+      align-items: center;
+      min-height: 70px;
+    }
+
+    .timeline-item:hover {
+      border-color: var(--line-strong);
+      background: var(--bg-panel-elev);
+    }
+
+    .timeline-item.active {
+      border-color: var(--phosphor);
+      background: rgba(53, 255, 130, 0.08);
+    }
+
+    .tl-year {
+      font-family: var(--font-mono);
+      font-size: 1rem;
+      font-weight: 700;
+      color: var(--amber);
+    }
+
+    .tl-body {
+      min-width: 0;
+    }
+
+    .tl-title {
+      font-family: var(--font-body);
+      font-weight: 700;
+      font-size: 0.94rem;
+      color: var(--ink);
+      margin-bottom: 2px;
+    }
+
+    .tl-summary {
+      font-size: 0.8rem;
+      color: var(--ink-muted);
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+
+    .tl-tag {
+      font-family: var(--font-mono);
+      font-size: 0.63rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 4px 8px;
+      border-radius: 4px;
+      border: 1px solid var(--line);
+      color: var(--ink-muted);
+      white-space: nowrap;
+    }
+
+    .dossier-card {
+      position: sticky;
+      top: 90px;
+      background: var(--bg-panel);
+      border: 1px solid var(--line-strong);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .dossier-stamp {
+      display: inline-block;
+      font-family: var(--font-mono);
+      font-size: 0.66rem;
+      font-weight: 700;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--red-sig);
+      border: 1.5px solid rgba(255, 77, 77, 0.55);
+      padding: 3px 9px;
+      border-radius: 3px;
+      margin-bottom: 12px;
+    }
+
+    .dossier-title {
+      font-family: var(--font-display);
+      font-size: 1.38rem;
+      font-weight: 700;
+      margin: 0 0 8px;
+      line-height: 1.18;
+    }
+
+    .dossier-meta {
+      font-family: var(--font-mono);
+      font-size: 0.72rem;
+      color: var(--amber);
+      margin-bottom: 14px;
+    }
+
+    .dossier-desc {
+      font-size: 0.92rem;
+      color: var(--ink-muted);
+      margin: 0 0 16px;
+    }
+
+    .dossier-kv {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .kv-box {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      background: #070a08;
+    }
+
+    .kv-label {
+      font-family: var(--font-mono);
+      font-size: 0.62rem;
+      color: var(--ink-dim);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .kv-val {
+      font-family: var(--font-mono);
+      font-size: 0.82rem;
+      color: var(--ink);
+      margin-top: 3px;
+    }
+
+    /* EM Shielding Calculator */
+    .calc-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+      gap: 20px;
+    }
+
+    .calc-card {
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      padding: 20px;
+    }
+
+    .calc-inputs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .field {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .field label {
+      font-family: var(--font-mono);
+      font-size: 0.7rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--ink-muted);
+    }
+
+    .field select,
+    .field input[type="number"] {
+      min-height: 44px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--line-strong);
+      background: #060907;
+      color: var(--ink);
+      font-family: var(--font-mono);
+      font-size: 0.86rem;
+    }
+
+    .calc-results {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+
+    .result-box {
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      background: #060907;
+    }
+
+    .result-num {
+      font-family: var(--font-mono);
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--phosphor);
+      margin-top: 4px;
+    }
+
+    .result-num.amber { color: var(--amber); }
+
+    .formula-bar {
+      font-family: var(--font-mono);
+      font-size: 0.75rem;
+      color: var(--ink-muted);
+      background: rgba(53, 255, 130, 0.05);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    /* FAQ Accordion */
+    .faq-list {
+      display: grid;
+      gap: 10px;
+    }
+
+    details.faq-item {
+      background: var(--bg-panel);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      padding: 4px 16px;
+    }
+
+    details.faq-item[open] {
+      border-color: var(--line-strong);
+    }
+
+    details.faq-item summary {
+      list-style: none;
+      cursor: pointer;
+      min-height: 52px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      font-weight: 600;
+      font-size: 0.96rem;
+      color: var(--ink);
+    }
+
+    details.faq-item summary::-webkit-details-marker {
+      display: none;
+    }
+
+    details.faq-item summary::after {
+      content: "+";
+      font-family: var(--font-mono);
+      font-size: 1.1rem;
+      color: var(--phosphor);
+      flex-shrink: 0;
+    }
+
+    details.faq-item[open] summary::after {
+      content: "−";
+      color: var(--amber);
+    }
+
+    .faq-body {
+      padding: 0 0 16px;
+      color: var(--ink-muted);
+      font-size: 0.9rem;
+      border-top: 1px solid var(--line);
+      padding-top: 12px;
+    }
+
+    /* Footer */
+    footer {
+      margin-top: 56px;
+      padding: 26px 0 10px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--font-mono);
+      font-size: 0.74rem;
+      color: var(--ink-muted);
+    }
+
+    .footer-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+
+    .footer-links a {
+      color: var(--ink-muted);
+      text-decoration: none;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-sm);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.16s, border-color 0.16s, background 0.16s;
+    }
+
+    .footer-links a:hover {
+      color: var(--phosphor);
+      border-color: var(--phosphor);
+      background: rgba(53, 255, 130, 0.06);
+    }
+
+    .footer-links a.coffee-link {
+      border-color: var(--line-amber);
+      color: var(--amber);
+      background: var(--amber-soft);
+    }
+
+    .footer-links a.coffee-link:hover {
+      border-color: var(--amber);
+      background: rgba(255, 176, 32, 0.22);
+      color: #ffe2a4;
+    }
+
+    /* Responsive */
+    @media (max-width: 1080px) {
+      .hero {
+        grid-template-columns: 1fr;
+      }
+      .workstation {
+        grid-template-columns: 1fr;
+      }
+      .timeline-layout {
+        grid-template-columns: 1fr;
+      }
+      .dossier-card {
+        position: static;
+      }
+      .calc-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 680px) {
+      .app-shell {
+        padding: 0 14px 48px;
+      }
+      .topbar {
+        padding: 12px 0;
+      }
+      .nav-links {
+        width: 100%;
+        justify-content: space-between;
+      }
+      .nav-links a {
+        flex: 1 1 auto;
+        justify-content: center;
+        padding: 6px 6px;
+        font-size: 0.68rem;
+      }
+      .two-col-controls,
+      .calc-inputs,
+      .calc-results,
+      .dossier-kv {
+        grid-template-columns: 1fr;
+      }
+      .fine-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+      .audio-bar {
+        grid-template-columns: 1fr;
+      }
+      .timeline-item {
+        grid-template-columns: 60px minmax(0, 1fr);
+      }
+      .tl-tag {
+        grid-column: 1 / -1;
+        justify-self: start;
+      }
+      .hero-meta-grid {
+        grid-template-columns: 1fr 1fr;
+      }
+      .footer-links {
+        width: 100%;
+      }
+      .footer-links a {
+        flex: 1 1 auto;
+        justify-content: center;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+      }
+    }
+  </style>
+</head>
+<body>
+  <a href="#main-workstation" class="skip-link">Skip to RF Receiver</a>
+
+  <div class="app-shell">
+    <!-- Top Header -->
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#35ff82" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="Phosphor oscilloscope icon">
+            <title>Oscilloscope Signal Emblem</title>
+            <rect x="2" y="4" width="20" height="16" rx="2" stroke="rgba(53,255,130,0.55)" />
+            <path d="M3 12h3l2-5 3 10 2.5-6 2 2H21" />
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-title">Van Eck PHREAK Radio</span>
+          <span class="brand-sub">Project #014 · TEMPEST &amp; CRT Emanation Lab</span>
+        </div>
+      </div>
+
+      <nav class="nav-links" aria-label="Primary sections">
+        <a href="#main-workstation">Receiver</a>
+        <a href="#presets">Carriers</a>
+        <a href="#timeline">NACSIM 5000</a>
+        <a href="#shielding">Shielding Calc</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="topbar-actions">
+        <span class="classification-pill" id="topStatusPill">
+          <span class="status-dot" id="topStatusDot"></span>
+          <span id="topStatusText">DECLASSIFIED · LAB READY</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" aria-label="Introduction">
+      <div>
+        <p class="eyebrow">Hidden Tech History · VHF/UHF Raster Intercept</p>
+        <h1>Every CRT Beam Is a <span class="accent">Radio Transmitter.</span></h1>
+        <p class="hero-copy">
+          In 1985, Dutch researcher Wim van Eck demonstrated that a standard television receiver and a directional antenna could reconstruct a computer screen's contents from across the street. Tune the AM dial below to intercept simulated historical raster scanlines, synthesize Web Audio heterodyne static, and inspect declassified NSA NACSIM 5000 timelines.
+        </p>
+      </div>
+      <div class="hero-meta-grid">
+        <div class="meta-tile">
+          <div class="meta-label">Primary Standard</div>
+          <div class="meta-val amber">NACSIM 5000</div>
+        </div>
+        <div class="meta-tile">
+          <div class="meta-label">Tuning Span</div>
+          <div class="meta-val green">50 – 250 MHz</div>
+        </div>
+        <div class="meta-tile">
+          <div class="meta-label">Active Carriers</div>
+          <div class="meta-val">7 Historical Signals</div>
+        </div>
+        <div class="meta-tile">
+          <div class="meta-label">Audio Engine</div>
+          <div class="meta-val">Web Audio AM + BFO</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Main Interactive Workstation -->
+    <main id="main-workstation" class="workstation">
+      <!-- Left: CRT Phosphor Monitor + Spectrum -->
+      <section class="panel" aria-label="CRT Phosphor Monitor and RF Spectrum">
+        <div class="panel-head">
+          <div class="panel-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" role="img" aria-label="Monitor icon">
+              <title>CRT Receiver Output</title>
+              <rect x="2" y="3" width="20" height="14" rx="2"></rect>
+              <path d="M8 21h8M12 17v4"></path>
+            </svg>
+            <span>Intercept CRT Monitor</span>
+          </div>
+          <span class="panel-badge lost" id="lockBadge">NO CARRIER LOCK</span>
+        </div>
+
+        <div class="crt-bezel">
+          <div class="crt-frame">
+            <canvas id="crtCanvas" width="384" height="240" aria-label="Live simulated CRT phosphor display showing electromagnetic emanation raster reconstruction"></canvas>
+            <div class="crt-overlay" aria-hidden="true"></div>
+            <div class="crt-glare" aria-hidden="true"></div>
+            <div class="crt-hud-top">
+              <span id="hudFreq">FREQ: 135.40 MHz</span>
+              <span id="hudMode">PHOSPHOR: P31</span>
+            </div>
+            <div class="crt-hud-bottom">
+              <span id="hudSync">H-HOLD: 15.73 kHz · V-HOLD: 60.0 Hz</span>
+              <span id="hudShield">SHIELD: 0 dB</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="spectrum-wrap">
+          <div class="spectrum-header">
+            <span>RF SPECTRUM &amp; WATERFALL (CLICK / DRAG TO TUNE)</span>
+            <span id="specReadout">PEAK: 135.40 MHz · NOISE FLOOR: -96 dBm</span>
+          </div>
+          <canvas id="spectrumCanvas" width="760" height="150" aria-label="Interactive RF spectrum analyzer and waterfall display. Click or drag to tune receiver frequency."></canvas>
+          <div class="spectrum-scale" aria-hidden="true">
+            <span>50 MHz</span>
+            <span>90 MHz</span>
+            <span>130 MHz</span>
+            <span>170 MHz</span>
+            <span>210 MHz</span>
+            <span>250 MHz</span>
+          </div>
+        </div>
+
+        <div class="signal-brief" id="signalBrief">
+          <div class="signal-brief-header">
+            <h2 class="signal-brief-title" id="briefTitle">1985 · Wim van Eck — Computers &amp; Security</h2>
+            <span class="signal-brief-freq" id="briefFreq">TARGET: 135.40 MHz</span>
+          </div>
+          <p class="signal-brief-text" id="briefText">
+            High-voltage video amplifier edge transitions (dV/dt) radiate VHF harmonics. Tune precisely onto the carrier and align H-SYNC / V-SYNC to resolve the intercepted green-screen terminal text.
+          </p>
+        </div>
+      </section>
+
+      <!-- Right: Analog Tuning Deck -->
+      <aside class="panel" aria-label="AM Receiver Tuning Controls">
+        <div class="panel-head">
+          <div class="panel-title">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" role="img" aria-label="Dial icon">
+              <title>Tuning Controls</title>
+              <circle cx="12" cy="12" r="9"></circle>
+              <path d="M12 12l4-4"></path>
+            </svg>
+            <span>AM Receiver Deck</span>
+          </div>
+          <button type="button" id="autoSyncBtn" class="btn-amber" title="Lock H-Sync and V-Sync to active carrier">AUTO-SYNC</button>
+        </div>
+
+        <div class="controls-body">
+          <!-- Frequency Readout -->
+          <div class="freq-display">
+            <div>
+              <div class="meta-label" style="margin-bottom:4px;">LOCAL OSCILLATOR</div>
+              <div class="freq-readout"><span id="freqValue">135.40</span><span class="freq-unit">MHz</span></div>
+            </div>
+            <div class="signal-meter">
+              <div class="signal-dbm" id="dbmValue">-54 dBm</div>
+              <div class="signal-snr" id="snrValue">SNR: +42.0 dB</div>
+            </div>
+          </div>
+
+          <!-- S-Meter -->
+          <div class="control-group">
+            <div class="control-label-row">
+              <span>Signal Strength (S-Meter)</span>
+              <span class="control-val" id="lockPct">LOCK 100%</span>
+            </div>
+            <div class="s-meter" id="sMeter" role="meter" aria-label="RF signal lock strength" aria-valuemin="0" aria-valuemax="100" aria-valuenow="100"></div>
+          </div>
+
+          <!-- Main AM Tuning Dial -->
+          <div class="control-group">
+            <div class="control-label-row">
+              <label for="freqSlider">AM Tuning Dial (50–250 MHz)</label>
+              <span class="control-val" id="carrierDelta">Δ 0.00 MHz</span>
+            </div>
+            <input type="range" id="freqSlider" min="50" max="250" step="0.05" value="135.40" aria-label="AM tuning frequency in MHz" />
+            <div class="fine-row">
+              <button type="button" id="stepDownBig">-1.00</button>
+              <button type="button" id="stepDownSmall">-0.05</button>
+              <button type="button" id="stepUpSmall">+0.05</button>
+              <button type="button" id="stepUpBig">+1.00</button>
+            </div>
+          </div>
+
+          <!-- H-Sync & V-Sync -->
+          <div class="two-col-controls">
+            <div class="control-group">
+              <div class="control-label-row">
+                <label for="hSyncSlider">H-Hold (Tear)</label>
+                <span class="control-val" id="hSyncVal">0.0%</span>
+              </div>
+              <input type="range" id="hSyncSlider" min="-100" max="100" step="1" value="0" aria-label="Horizontal sync hold" />
+            </div>
+            <div class="control-group">
+              <div class="control-label-row">
+                <label for="vSyncSlider">V-Hold (Roll)</label>
+                <span class="control-val" id="vSyncVal">0.0%</span>
+              </div>
+              <input type="range" id="vSyncSlider" min="-100" max="100" step="1" value="0" aria-label="Vertical sync hold" />
+            </div>
+          </div>
+
+          <!-- Phosphor Chemistry -->
+          <div class="control-group">
+            <div class="control-label-row">
+              <span>CRT Phosphor Chemistry</span>
+              <span class="control-val" id="phosphorDesc">Medium Persistence</span>
+            </div>
+            <div class="pill-group" role="group" aria-label="Phosphor type">
+              <button type="button" class="pill-btn active" data-phosphor="p31">P31 GREEN</button>
+              <button type="button" class="pill-btn" data-phosphor="p39">P39 AMBER</button>
+              <button type="button" class="pill-btn" data-phosphor="p4">P4 B&amp;W</button>
+            </div>
+          </div>
+
+          <!-- EM Shielding -->
+          <div class="control-group">
+            <div class="control-label-row">
+              <span>EM Shielding Enclosure</span>
+              <span class="control-val" id="shieldLossReadout">0 dB Loss</span>
+            </div>
+            <div class="shield-grid" role="group" aria-label="EM shielding level">
+              <button type="button" class="shield-btn active" data-shield="0" data-label="OPEN AIR">
+                <span class="s-name">Open Air (Unshielded)</span>
+                <span class="s-loss">0 dB attenuation</span>
+              </button>
+              <button type="button" class="shield-btn" data-shield="20" data-label="ALUM MESH">
+                <span class="s-name">Aluminum Foil / Mesh</span>
+                <span class="s-loss">-20 dB attenuation</span>
+              </button>
+              <button type="button" class="shield-btn" data-shield="38" data-label="COPPER BOX">
+                <span class="s-name">Copper Faraday Cage</span>
+                <span class="s-loss">-38 dB attenuation</span>
+              </button>
+              <button type="button" class="shield-btn" data-shield="62" data-label="SCIF MU-METAL">
+                <span class="s-name">TEMPEST Zone 0 SCIF</span>
+                <span class="s-loss">-62 dB attenuation</span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Web Audio Controls -->
+          <div class="audio-bar">
+            <button type="button" id="audioToggleBtn" class="btn-primary" aria-pressed="false">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" role="img" aria-label="Audio wave icon">
+                <title>Web Audio Synthesizer</title>
+                <path d="M11 5L6 9H2v6h4l5 4V5z"></path>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"></path>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"></path>
+              </svg>
+              <span id="audioToggleText">ENGAGE AM AUDIO</span>
+            </button>
+            <div class="control-group" style="gap:2px;">
+              <div class="control-label-row">
+                <label for="volumeSlider">Gain</label>
+                <span class="control-val" id="volVal">45%</span>
+              </div>
+              <input type="range" id="volumeSlider" min="0" max="100" step="1" value="45" aria-label="Audio output volume" />
+            </div>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Historical Carrier Presets -->
+    <section id="presets" class="presets-section" aria-label="Historical Carrier Frequencies">
+      <div class="section-head" style="margin-bottom:6px;">
+        <div>
+          <p class="eyebrow">Channel Directory</p>
+          <h2 style="font-size:1.4rem;">Interceptable Raster Carriers</h2>
+        </div>
+        <span class="panel-badge">7 Declassified Frequency Profiles</span>
+      </div>
+      <div class="presets-grid" id="presetsGrid"></div>
+    </section>
+
+    <!-- Declassified Timeline Inspector -->
+    <section id="timeline" class="section" aria-label="NSA NACSIM 5000 Declassified Timeline">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Declassified Archive · 1943 – 2024</p>
+          <h2>NSA NACSIM 5000 &amp; TEMPEST Timeline</h2>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter timeline events">
+          <button type="button" class="filter-btn active" data-filter="ALL">ALL</button>
+          <button type="button" class="filter-btn" data-filter="DISCOVERY">DISCOVERY</button>
+          <button type="button" class="filter-btn" data-filter="STANDARDS">STANDARDS</button>
+          <button type="button" class="filter-btn" data-filter="ACADEMIC">ACADEMIC</button>
+        </div>
+      </div>
+
+      <div class="timeline-layout">
+        <div class="timeline-list" id="timelineList"></div>
+        <article class="dossier-card" id="dossierCard" aria-live="polite">
+          <span class="dossier-stamp" id="dossierStamp">DECLASSIFIED · FOIA</span>
+          <h3 class="dossier-title" id="dossierTitle">Wim van Eck Publishes CRT Eavesdropping</h3>
+          <div class="dossier-meta" id="dossierMeta">1985 · PTT Netherlands · Computers &amp; Security Vol. 4</div>
+          <p class="dossier-desc" id="dossierDesc"></p>
+          <div class="dossier-kv">
+            <div class="kv-box">
+              <div class="kv-label">Reference Doc</div>
+              <div class="kv-val" id="dossierDoc">Computers &amp; Security</div>
+            </div>
+            <div class="kv-box">
+              <div class="kv-label">Primary Vector</div>
+              <div class="kv-val" id="dossierVector">Video Amp Harmonics</div>
+            </div>
+          </div>
+          <button type="button" class="btn-primary" id="dossierTuneBtn" style="width:100%;">TUNE RECEIVER TO THIS ERA</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- EM Shielding Physics Calculator -->
+    <section id="shielding" class="section" aria-label="Electromagnetic Shielding Calculator">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Schelkunoff Approximation · Live RF Physics</p>
+          <h2>EM Shielding &amp; Skin-Depth Calculator</h2>
+        </div>
+        <button type="button" id="syncCalcFreqBtn" class="btn-amber">SYNC TO DIAL FREQ</button>
+      </div>
+
+      <div class="calc-grid">
+        <div class="calc-card">
+          <div class="calc-inputs">
+            <div class="field">
+              <label for="calcMaterial">Shield Material</label>
+              <select id="calcMaterial">
+                <option value="copper">Copper (Cu) — σ = 5.96e7 S/m</option>
+                <option value="aluminum">Aluminum (Al) — σ = 3.50e7 S/m</option>
+                <option value="steel">Cold-Rolled Steel — σ = 1.0e7 S/m</option>
+                <option value="mumetal">Mu-Metal (μr ≈ 20,000)</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="calcFreq">Frequency (MHz)</label>
+              <input type="number" id="calcFreq" min="0.1" max="5000" step="0.5" value="135.4" />
+            </div>
+            <div class="field">
+              <label for="calcThickness">Wall Thickness (mm)</label>
+              <input type="number" id="calcThickness" min="0.01" max="20" step="0.05" value="0.5" />
+            </div>
+            <div class="field">
+              <label for="calcWave">Wave Impedance Model</label>
+              <select id="calcWave">
+                <option value="farfield">Far-Field Plane Wave (377 Ω)</option>
+                <option value="efield">Near-Field Electric (E-field)</option>
+                <option value="hfield">Near-Field Magnetic (H-field)</option>
+              </select>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-card">
+          <div class="calc-results">
+            <div class="result-box">
+              <div class="meta-label">Skin Depth (δ)</div>
+              <div class="result-num" id="resSkinDepth">5.61 μm</div>
+            </div>
+            <div class="result-box">
+              <div class="meta-label">Absorption Loss (A)</div>
+              <div class="result-num amber" id="resAbsorption">774.2 dB</div>
+            </div>
+            <div class="result-box">
+              <div class="meta-label">Total SE (R + A)</div>
+              <div class="result-num" id="resTotalSE">865.1 dB</div>
+            </div>
+          </div>
+          <div class="formula-bar" id="formulaNote">
+            <strong>δ = 1 / √(π · f · μ · σ)</strong> · Solid metal exceeds 100 dB easily, which is why real-world TEMPEST leakage occurs through <em>apertures, seams, ventilation grilles, and unshielded cables</em> acting as slot antennas.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section" aria-label="Frequently Asked Questions">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Technical Reference</p>
+          <h2>TEMPEST &amp; Van Eck FAQ</h2>
+        </div>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item" open>
+          <summary>What is Van Eck phreaking?</summary>
+          <div class="faq-body">
+            Van Eck phreaking is the interception of electromagnetic radiation emitted by video displays, cables, and electronics to reconstruct the image shown on screen from a distance. It is named after Dutch researcher Wim van Eck, who published the first unclassified proof-of-concept paper in <em>Computers &amp; Security</em> in 1985.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>What is NSA NACSIM 5000 (TEMPEST)?</summary>
+          <div class="faq-body">
+            NACSIM 5000, later superseded by NSTISSAM TEMPEST/1-92, is the U.S. government specification defining standards for limiting compromising electromagnetic emanations from classified information processing equipment using Red/Black separation, filtering, and physical shielding.
+          </div>
+        </details>
+        <details class="faq-item">
+          <summary>Does Van Eck phreaking work on modern LCD or HDMI displays?</summary>
+          <div class="faq-body">
+            Yes, though the physical mechanism differs from CRT electron beams. Researchers like Markus Kuhn (2004) demonstrated that flat-panel LCD displays and digital video interfaces such as DVI/HDMI emit compromising high-frequency harmonics driven by differential signaling transitions and pixel clock timing.
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+      <div>Engineered by Neal Frazier Tech (@1nc0gn30) • NullAI Platform</div>
+      <div class="footer-links">
+        <a href="https://www.nealfrazier.tech/autopilot-100" target="_blank" rel="noopener noreferrer">Autopilot 100</a>
+        <a href="https://x.com/nealfraziertech" target="_blank" rel="noopener noreferrer">@nealfraziertech</a>
+        <a href="https://buy.stripe.com/3cIfZg27PdKo2D64Ocfw40X" target="_blank" rel="noopener noreferrer" class="coffee-link">☕ Buy Us a Coffee</a>
+      </div>
+    </footer>
+  </div>
+
+  <script>
+    (() => {
+      "use strict";
+
+      /* =========================================================================
+         1. Historical Carrier Profiles & Declassified Timeline Data
+         ========================================================================= */
+      const CARRIERS = [
+        {
+          id: "bell-131b2",
+          freq: 62.50,
+          year: "1943",
+          shortTitle: "Bell Labs 131-B2",
+          title: "1943 · Bell Labs 131-B2 Teletype Spike",
+          category: "DISCOVERY",
+          stamp: "DECLASSIFIED · NSA CRYPTOLOGIC",
+          doc: "TEMPEST: A Signal Problem (1972)",
+          vector: "Teletype Relay Spikes",
+          hRate: 11.2,
+          vRate: 50.0,
+          bandwidth: 1.6,
+          strength: -48,
+          brief: "During WWII, Bell Labs discovered that unshielded 131-B2 mixer relays used with encrypted SIGTOT teletypes leaked plaintext keying spikes up to 80 feet away across power lines and air.",
+          dossier: "Before computer monitors existed, Bell Telephone Laboratories engineers troubleshooting the 131-B2 mixer observed sharp voltage pulses appearing on an oscilloscope in a separate building. Those pulses correlated directly with unencrypted plaintext letters before XOR mixing. The discovery birthed the entire discipline of COMSEC emission security (EMSEC).",
+          renderMode: "teletype"
+        },
+        {
+          id: "project-tempest",
+          freq: 88.25,
+          year: "1951",
+          shortTitle: "Project TEMPEST",
+          title: "1951 · Project TEMPEST / CIA Hush-Up",
+          category: "STANDARDS",
+          stamp: "PARTIALLY REDACTED · 1951",
+          doc: "NAG-1A / CIA EMSEC Memo",
+          vector: "Unshielded Oscillator Harmonics",
+          hRate: 13.8,
+          vRate: 50.0,
+          bandwidth: 1.5,
+          strength: -52,
+          brief: "Early Cold War intelligence memos established the codename TEMPEST (Transient Electromagnetic Pulse Emanation Standard — a later backronym) to classify unintentional RF leakage.",
+          dossier: "Following the 131-B2 revelation, U.S. intelligence agencies initiated strict compartmented controls on electromagnetic emanations. Embassy sites were surveyed for VHF radiation from teleprinters, cipher rotors, and power cabling, forming the basis for the first emission distance requirements.",
+          renderMode: "memo"
+        },
+        {
+          id: "nacsim-5000",
+          freq: 114.75,
+          year: "1968",
+          shortTitle: "NSA NACSIM 5000",
+          title: "1968 · NSA NACSIM 5000 (Red / Black)",
+          category: "STANDARDS",
+          stamp: "DECLASSIFIED · NACSIM 5000",
+          doc: "NACSIM 5000 / 5100A",
+          vector: "Red/Black Ground Loops",
+          hRate: 15.62,
+          vRate: 50.0,
+          bandwidth: 1.8,
+          strength: -46,
+          brief: "NACSIM 5000 codified Red/Black physical isolation: separating unencrypted sensitive circuits (RED) from encrypted or public external lines (BLACK) using shielded conduits and line filters.",
+          dossier: "By the late 1960s, the National Security Agency unified TEMPEST testing fundamentals under NACSIM 5000. It defined the mandatory separation between RED signals (carrying plaintext classified data) and BLACK signals (encrypted or unclassified interfaces), including optical isolators, dedicated ground planes, and Faraday enclosures.",
+          renderMode: "redblack"
+        },
+        {
+          id: "van-eck-1985",
+          freq: 135.40,
+          year: "1985",
+          shortTitle: "Wim van Eck CRT",
+          title: "1985 · Wim van Eck — Computers & Security",
+          category: "ACADEMIC",
+          stamp: "PUBLIC PAPER · 1985",
+          doc: "Computers & Security 4 (1985)",
+          vector: "CRT Video Amp dV/dt",
+          hRate: 15.73,
+          vRate: 60.0,
+          bandwidth: 1.9,
+          strength: -42,
+          brief: "Dutch engineer Wim van Eck published the first unclassified blueprint for intercepting CRT video signals using a modified consumer television set and a directional Yagi antenna.",
+          dossier: "Working at PTT Netherlands, Wim van Eck showed that sharp intensity transitions in a CRT electron beam emit broadband VHF radio signals strong enough to be reconstructed remotely. His landmark paper broke the government monopoly on TEMPEST knowledge and demonstrated that even low-cost equipment could eavesdrop on unshielded video terminals.",
+          renderMode: "vaneck"
+        },
+        {
+          id: "soft-tempest",
+          freq: 172.80,
+          year: "1998",
+          shortTitle: "Soft Tempest",
+          title: "1998 · Soft Tempest (Kuhn & Anderson)",
+          category: "ACADEMIC",
+          stamp: "CAMBRIDGE LAB · 1998",
+          doc: "Info Hiding Workshop (1998)",
+          vector: "High-Freq Font Edges",
+          hRate: 31.47,
+          vRate: 60.0,
+          bandwidth: 1.7,
+          strength: -50,
+          brief: "Markus Kuhn and Ross Anderson proved that software filtering—removing the top 30% of spatial frequencies from display fonts—dramatically attenuates compromising RF emanations.",
+          dossier: "Instead of wrapping an entire room in copper, Kuhn and Anderson introduced 'Soft Tempest': software-only countermeasures that smooth sharp black-to-white pixel transitions. Because electromagnetic radiation scales with the derivative dV/dt of the video signal, low-pass filtering glyphs keeps text readable while suppressing its RF signature.",
+          renderMode: "softtempest"
+        },
+        {
+          id: "lcd-hdmi",
+          freq: 215.10,
+          year: "2009",
+          shortTitle: "LCD & HDMI TMDS",
+          title: "2009 · Flat-Panel LCD & HDMI Leakage",
+          category: "ACADEMIC",
+          stamp: "OPEN RESEARCH · 2004–2009",
+          doc: "IEEE S&P / Vuagnoux & Pasini",
+          vector: "TMDS Clock Harmonics",
+          hRate: 48.36,
+          vRate: 60.0,
+          bandwidth: 1.75,
+          strength: -54,
+          brief: "Digital video interfaces like DVI and HDMI replaced analog CRTs, yet their high-speed differential TMDS pairs still radiate recoverable pixel transitions across tens of meters.",
+          dossier: "Researchers dispelled the myth that replacing bulky CRTs with flat-panel LCDs eliminated Van Eck phreaking. Markus Kuhn (2004) showed laptop LCD buses radiate readable text, and subsequent studies demonstrated that serial TMDS encoding on HDMI cables amplifies specific bit patterns into detectable RF carriers.",
+          renderMode: "tmds"
+        },
+        {
+          id: "modern-em",
+          freq: 238.60,
+          year: "2024",
+          shortTitle: "SDR & Neural EM",
+          title: "2024 · Deep-Learning SDR Emanation Recovery",
+          category: "DISCOVERY",
+          stamp: "MODERN SIGINT · 2024",
+          doc: "Deep-TEMPEST / SDR Stack",
+          vector: "GPU & USB-C Side-Channel",
+          hRate: 67.50,
+          vRate: 60.0,
+          bandwidth: 1.65,
+          strength: -55,
+          brief: "Low-cost Software Defined Radios combined with neural denoisers can recover faint, overlapped HDMI and display-cable emanations buried deep beneath urban RF noise floors.",
+          dossier: "Modern TEMPEST research pairs $200 wideband SDR dongles with machine-learning pipelines trained to invert channel distortion and multipath interference. Even when raw RF captures appear visually unreadable on a classic raster monitor, neural models recover recognizable characters from switching edges.",
+          renderMode: "modern"
+        }
+      ];
+
+      /* =========================================================================
+         2. Receiver State
+         ========================================================================= */
+      const state = {
+        freq: 135.40,
+        hSync: 0,
+        vSync: 0,
+        phosphor: "p31",
+        shieldDb: 0,
+        shieldLabel: "OPEN AIR",
+        audioOn: false,
+        volume: 0.45,
+        activeFilter: "ALL",
+        selectedTimelineId: "van-eck-1985",
+        // Computed live telemetry
+        nearestCarrier: CARRIERS[3],
+        lockQuality: 1.0,
+        signalDbm: -42,
+        snrDb: 54
+      };
+
+      const PHOSPHORS = {
+        p31: { name: "P31", desc: "Medium Persistence", rgb: [53, 255, 130], bg: [2, 9, 5], hex: "#35ff82" },
+        p39: { name: "P39", desc: "Amber High-Contrast", rgb: [255, 176, 32], bg: [10, 6, 2], hex: "#ffb020" },
+        p4:  { name: "P4",  desc: "White Monochrome",   rgb: [228, 236, 232], bg: [6, 7, 8], hex: "#e4ece8" }
+      };
+
+      /* =========================================================================
+         3. DOM References
+         ========================================================================= */
+      const crtCanvas = document.getElementById("crtCanvas");
+      const crtCtx = crtCanvas.getContext("2d", { willReadFrequently: true });
+      const specCanvas = document.getElementById("spectrumCanvas");
+      const specCtx = specCanvas.getContext("2d");
+
+      const freqSlider = document.getElementById("freqSlider");
+      const freqValue = document.getElementById("freqValue");
+      const carrierDelta = document.getElementById("carrierDelta");
+      const dbmValue = document.getElementById("dbmValue");
+      const snrValue = document.getElementById("snrValue");
+      const lockBadge = document.getElementById("lockBadge");
+      const lockPct = document.getElementById("lockPct");
+      const sMeter = document.getElementById("sMeter");
+      const hudFreq = document.getElementById("hudFreq");
+      const hudMode = document.getElementById("hudMode");
+      const hudSync = document.getElementById("hudSync");
+      const hudShield = document.getElementById("hudShield");
+      const specReadout = document.getElementById("specReadout");
+      const briefTitle = document.getElementById("briefTitle");
+      const briefFreq = document.getElementById("briefFreq");
+      const briefText = document.getElementById("briefText");
+      const hSyncSlider = document.getElementById("hSyncSlider");
+      const vSyncSlider = document.getElementById("vSyncSlider");
+      const hSyncVal = document.getElementById("hSyncVal");
+      const vSyncVal = document.getElementById("vSyncVal");
+      const phosphorDesc = document.getElementById("phosphorDesc");
+      const shieldLossReadout = document.getElementById("shieldLossReadout");
+      const audioToggleBtn = document.getElementById("audioToggleBtn");
+      const audioToggleText = document.getElementById("audioToggleText");
+      const volumeSlider = document.getElementById("volumeSlider");
+      const volVal = document.getElementById("volVal");
+      const topStatusDot = document.getElementById("topStatusDot");
+      const topStatusText = document.getElementById("topStatusText");
+
+      // Build S-meter segments
+      const S_SEGS = 16;
+      const segEls = [];
+      for (let i = 0; i < S_SEGS; i++) {
+        const div = document.createElement("div");
+        div.className = "s-seg";
+        sMeter.appendChild(div);
+        segEls.push(div);
+      }
+
+      /* =========================================================================
+         4. Offscreen Source Buffer (Simulated Target Monitor Content)
+         ========================================================================= */
+      const W = crtCanvas.width;
+      const H = crtCanvas.height;
+      const srcCanvas = document.createElement("canvas");
+      srcCanvas.width = W;
+      srcCanvas.height = H;
+      const srcCtx = srcCanvas.getContext("2d", { willReadFrequently: true });
+
+      const frameImgData = crtCtx.createImageData(W, H);
+      let cachedRenderMode = null;
+      let cachedSrcPixels = null;
+
+      function renderSourcePattern(carrier, tick) {
+        const mode = carrier.renderMode;
+        const c = srcCtx;
+        c.fillStyle = "#000";
+        c.fillRect(0, 0, W, H);
+        c.fillStyle = "#fff";
+        c.strokeStyle = "#fff";
+
+        // Subtle frame border
+        c.lineWidth = 2;
+        c.strokeRect(10, 10, W - 20, H - 20);
+
+        if (mode === "teletype") {
+          c.font = "bold 16px 'JetBrains Mono', monospace";
+          c.fillText("BELL LABS 131-B2 MIXER [1943]", 22, 42);
+          c.font = "12px 'JetBrains Mono', monospace";
+          c.fillText("SIGTOT RELAY SPIKE INTERCEPT", 22, 66);
+          // Waveform of key clicks
+          c.beginPath();
+          for (let x = 22; x < W - 22; x += 2) {
+            const p = Math.sin((x + tick * 6) * 0.25);
+            const spike = ((x + Math.floor(tick * 3)) % 28 < 4) ? -28 : 0;
+            const y = 135 + p * 6 + spike;
+            if (x === 22) c.moveTo(x, y);
+            else c.lineTo(x, y);
+          }
+          c.lineWidth = 2;
+          c.stroke();
+          c.fillText("PLAINTEXT:  R E L A Y  E X P O S E D", 22, 198);
+          c.fillText("DIST: 80 FT  //  SHIELDING: NONE", 22, 216);
+        } else if (mode === "memo") {
+          c.font = "bold 18px 'JetBrains Mono', monospace";
+          c.fillText("MEMORANDUM // PROJECT TEMPEST", 22, 44);
+          c.fillRect(22, 54, W - 44, 2);
+          c.font = "12px 'JetBrains Mono', monospace";
+          c.fillText("DATE: 1951   ORIGIN: COMPARTMENTED", 22, 80);
+          c.fillText("SUBJ: UNINTENTIONAL RF EMANATIONS", 22, 102);
+          // Redaction bars
+          c.fillRect(22, 120, 210, 14);
+          c.fillText("  VHF LEAKAGE AT", 240, 132);
+          c.fillRect(22, 144, 310, 14);
+          c.fillRect(22, 168, 175, 14);
+          c.fillText("NACSIM 5100", 210, 180);
+          c.fillText("STATUS: DECLASSIFIED EXCERPT", 22, 212);
+        } else if (mode === "redblack") {
+          c.font = "bold 15px 'JetBrains Mono', monospace";
+          c.fillText("NSA NACSIM 5000 // RED / BLACK", 22, 40);
+          // RED box
+          c.strokeRect(24, 64, 132, 92);
+          c.font = "bold 18px 'JetBrains Mono', monospace";
+          c.fillText("RED", 72, 102);
+          c.font = "11px 'JetBrains Mono', monospace";
+          c.fillText("PLAINTEXT BUS", 42, 124);
+          c.fillText("CLASSIFIED", 50, 140);
+          // Isolation barrier
+          for (let y = 58; y < 174; y += 12) {
+            c.fillRect(190, y, 4, 7);
+          }
+          c.fillText("FILTER / OPTO", 150, 186);
+          // BLACK box
+          c.strokeRect(228, 64, 132, 92);
+          c.font = "bold 18px 'JetBrains Mono', monospace";
+          c.fillText("BLACK", 262, 102);
+          c.font = "11px 'JetBrains Mono', monospace";
+          c.fillText("CIPHERTEXT", 256, 124);
+          c.fillText("PUBLIC LINE", 252, 140);
+          c.fillText("GND ISOLATION: > 60 dB REQUIRED", 24, 214);
+        } else if (mode === "vaneck") {
+          c.font = "bold 16px 'JetBrains Mono', monospace";
+          c.fillText("C> PTT NETHERLANDS [1985]", 24, 42);
+          c.fillRect(24, 50, W - 48, 2);
+          c.font = "13px 'JetBrains Mono', monospace";
+          c.fillText("WIM VAN ECK - CRT INTERCEPT", 24, 78);
+          c.fillText("COMPUTERS & SECURITY, VOL. 4", 24, 98);
+          c.fillText("--------------------------------", 24, 118);
+          c.font = "bold 20px 'JetBrains Mono', monospace";
+          c.fillText("SECRET TEXT LEAK", 24, 150);
+          c.font = "12px 'JetBrains Mono', monospace";
+          c.fillText("RX: MODIFIED TV + YAGI ANTENNA", 24, 184);
+          c.fillText("VIDEO AMP EDGE: dV/dt RADIATION", 24, 206);
+          if (Math.floor(tick / 12) % 2 === 0) {
+            c.fillRect(326, 194, 12, 14);
+          }
+        } else if (mode === "softtempest") {
+          c.font = "bold 15px 'JetBrains Mono', monospace";
+          c.fillText("SOFT TEMPEST // KUHN & ANDERSON", 22, 40);
+          c.font = "11px 'JetBrains Mono', monospace";
+          c.fillText("STANDARD FONT (SHARP dV/dt):", 22, 72);
+          c.font = "bold 26px 'JetBrains Mono', monospace";
+          c.fillText("ABC 12345", 22, 106);
+
+          c.font = "11px 'JetBrains Mono', monospace";
+          c.fillText("LOW-PASS FILTERED (-30% HF):", 22, 146);
+          c.save();
+          c.filter = "blur(1.3px)";
+          c.font = "bold 26px 'JetBrains Mono', monospace";
+          c.fillText("ABC 12345", 22, 180);
+          c.restore();
+
+          c.font = "11px 'JetBrains Mono', monospace";
+          c.fillText("ATTENUATION: ~10–15 dB IN SOFTWARE", 22, 214);
+        } else if (mode === "tmds") {
+          c.font = "bold 15px 'JetBrains Mono', monospace";
+          c.fillText("LCD / HDMI TMDS DIFFERENTIAL", 22, 40);
+          c.font = "11px 'JetBrains Mono', monospace";
+          c.fillText("PIXEL CLOCK: 148.5 MHz  [1080p]", 22, 62);
+          // Grid of simulated TMDS transition blocks
+          for (let row = 0; row < 5; row++) {
+            for (let col = 0; col < 10; col++) {
+              const bit = ((row * 7 + col * 3 + Math.floor(tick / 10)) % 3) === 0;
+              if (bit) {
+                c.fillRect(24 + col * 34, 80 + row * 22, 26, 14);
+              } else {
+                c.strokeRect(24 + col * 34, 80 + row * 22, 26, 14);
+              }
+            }
+          }
+          c.fillText("RECOVERABLE BY HARMONIC SCAN", 22, 214);
+        } else {
+          // modern
+          c.font = "bold 15px 'JetBrains Mono', monospace";
+          c.fillText("DEEP-TEMPEST // SDR + NEURAL RX", 22, 40);
+          c.font = "11px 'JetBrains Mono', monospace";
+          c.fillText("WIDEBAND CAPTURE: USB-C / HDMI", 22, 62);
+          // Simulated spectrogram bars inside CRT
+          for (let i = 0; i < 24; i++) {
+            const h = 18 + Math.abs(Math.sin(i * 0.45 + tick * 0.14)) * 72;
+            c.fillRect(24 + i * 14, 172 - h, 9, h);
+          }
+          c.fillText("CNN DENOISER CONFIDENCE: 91.4%", 22, 200);
+          c.fillText("NOISE FLOOR: -96 dBm", 22, 218);
+        }
+
+        cachedSrcPixels = c.getImageData(0, 0, W, H).data;
+        cachedRenderMode = mode + "_" + Math.floor(tick / 8);
+      }
+
+      /* =========================================================================
+         5. Web Audio API AM Static & Raster Buzz Synthesizer
+         ========================================================================= */
+      let audioCtx = null;
+      let noiseSource = null;
+      let noiseFilter = null;
+      let noiseGain = null;
+      let hOsc = null;
+      let hGain = null;
+      let bfoOsc = null;
+      let bfoGain = null;
+      let masterGain = null;
+
+      function initAudio() {
+        if (audioCtx) return;
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+
+        audioCtx = new AudioContextClass();
+        masterGain = audioCtx.createGain();
+        masterGain.gain.value = 0.0;
+        masterGain.connect(audioCtx.destination);
+
+        // White noise buffer (2 seconds looped)
+        const bufferSize = audioCtx.sampleRate * 2;
+        const noiseBuffer = audioCtx.createBuffer(1, bufferSize, audioCtx.sampleRate);
+        const output = noiseBuffer.getChannelData(0);
+        for (let i = 0; i < bufferSize; i++) {
+          output[i] = Math.random() * 2 - 1;
+        }
+
+        noiseSource = audioCtx.createBufferSource();
+        noiseSource.buffer = noiseBuffer;
+        noiseSource.loop = true;
+
+        noiseFilter = audioCtx.createBiquadFilter();
+        noiseFilter.type = "bandpass";
+        noiseFilter.frequency.value = 1400;
+        noiseFilter.Q.value = 0.9;
+
+        noiseGain = audioCtx.createGain();
+        noiseGain.gain.value = 0.25;
+
+        noiseSource.connect(noiseFilter);
+        noiseFilter.connect(noiseGain);
+        noiseGain.connect(masterGain);
+        noiseSource.start();
+
+        // Raster buzz (60/120/180 Hz sub-harmonic buzz simulating CRT frame/line rate)
+        hOsc = audioCtx.createOscillator();
+        hOsc.type = "sawtooth";
+        hOsc.frequency.value = 120;
+
+        const buzzFilter = audioCtx.createBiquadFilter();
+        buzzFilter.type = "lowpass";
+        buzzFilter.frequency.value = 620;
+
+        hGain = audioCtx.createGain();
+        hGain.gain.value = 0.0;
+
+        hOsc.connect(buzzFilter);
+        buzzFilter.connect(hGain);
+        hGain.connect(masterGain);
+        hOsc.start();
+
+        // BFO Heterodyne whistle when slightly detuned from carrier
+        bfoOsc = audioCtx.createOscillator();
+        bfoOsc.type = "sine";
+        bfoOsc.frequency.value = 900;
+
+        bfoGain = audioCtx.createGain();
+        bfoGain.gain.value = 0.0;
+
+        bfoOsc.connect(bfoGain);
+        bfoGain.connect(masterGain);
+        bfoOsc.start();
+      }
+
+      function updateAudioParams() {
+        if (!audioCtx || !state.audioOn) return;
+        const now = audioCtx.currentTime;
+        const lock = state.lockQuality;
+        const delta = Math.abs(state.freq - state.nearestCarrier.freq);
+
+        masterGain.gain.setTargetAtTime(state.volume * 0.42, now, 0.04);
+
+        // Static drops as lock improves
+        const staticLevel = 0.38 * (1 - lock * 0.72) + 0.06;
+        noiseGain.gain.setTargetAtTime(staticLevel, now, 0.04);
+        noiseFilter.frequency.setTargetAtTime(900 + lock * 950, now, 0.05);
+
+        // Raster buzz grows stronger on-carrier
+        const buzzFreq = state.nearestCarrier.vRate * 2 + (state.hSync * 0.35);
+        hOsc.frequency.setTargetAtTime(Math.max(40, buzzFreq), now, 0.05);
+        hGain.gain.setTargetAtTime(lock * 0.14, now, 0.05);
+
+        // Heterodyne whistle peaks when slightly off-center (0.05 to 2.0 MHz)
+        if (delta > 0.04 && delta < 3.2) {
+          const whistleGain = Math.max(0, 0.08 * (1 - delta / 3.2) * (1 - state.shieldDb / 75));
+          bfoOsc.frequency.setTargetAtTime(140 + delta * 820, now, 0.04);
+          bfoGain.gain.setTargetAtTime(whistleGain, now, 0.04);
+        } else {
+          bfoGain.gain.setTargetAtTime(0.0, now, 0.04);
+        }
+      }
+
+      function toggleAudio() {
+        if (!audioCtx) initAudio();
+        if (!audioCtx) return;
+        if (audioCtx.state === "suspended") {
+          audioCtx.resume();
+        }
+        state.audioOn = !state.audioOn;
+        audioToggleBtn.setAttribute("aria-pressed", String(state.audioOn));
+        if (state.audioOn) {
+          audioToggleText.textContent = "MUTE AM AUDIO";
+          topStatusDot.classList.add("live");
+          topStatusText.textContent = "RX AUDIO LIVE";
+          updateAudioParams();
+        } else {
+          audioToggleText.textContent = "ENGAGE AM AUDIO";
+          topStatusDot.classList.remove("live");
+          topStatusText.textContent = "DECLASSIFIED · LAB READY";
+          masterGain.gain.setTargetAtTime(0.0, audioCtx.currentTime, 0.04);
+        }
+      }
+
+      /* =========================================================================
+         6. Signal Physics & Telemetry Computation
+         ========================================================================= */
+      function computeTelemetry() {
+        let nearest = CARRIERS[0];
+        let minDelta = Math.abs(state.freq - nearest.freq);
+        for (let i = 1; i < CARRIERS.length; i++) {
+          const d = Math.abs(state.freq - CARRIERS[i].freq);
+          if (d < minDelta) {
+            minDelta = d;
+            nearest = CARRIERS[i];
+          }
+        }
+        state.nearestCarrier = nearest;
+
+        const sigma = nearest.bandwidth * 0.65;
+        const rawProximity = Math.exp(-(minDelta * minDelta) / (2 * sigma * sigma));
+        const noiseFloor = -96;
+        const rxDbm = noiseFloor + (nearest.strength - noiseFloor) * rawProximity - state.shieldDb;
+        const clampedDbm = Math.max(-108, rxDbm);
+        const snr = clampedDbm - noiseFloor;
+
+        // Effective visual lock combines carrier tuning + shielding attenuation
+        const quality = Math.max(0, Math.min(1, (snr - 2) / 40));
+
+        state.signalDbm = clampedDbm;
+        state.snrDb = snr;
+        state.lockQuality = quality;
+
+        // Update UI readouts
+        freqValue.textContent = state.freq.toFixed(2);
+        const signedDelta = state.freq - nearest.freq;
+        carrierDelta.textContent = `Δ ${signedDelta >= 0 ? "+" : ""}${signedDelta.toFixed(2)} MHz`;
+        dbmValue.textContent = `${clampedDbm.toFixed(0)} dBm`;
+        snrValue.textContent = `SNR: ${snr >= 0 ? "+" : ""}${snr.toFixed(1)} dB`;
+        const pct = Math.round(quality * 100);
+        lockPct.textContent = `LOCK ${pct}%`;
+        sMeter.setAttribute("aria-valuenow", String(pct));
+
+        // Update S-meter segments
+        const litCount = Math.round(quality * S_SEGS);
+        for (let i = 0; i < S_SEGS; i++) {
+          segEls[i].className = "s-seg";
+          if (i < litCount) {
+            if (i < 10) segEls[i].classList.add("on-green");
+            else if (i < 13) segEls[i].classList.add("on-amber");
+            else segEls[i].classList.add("on-red");
+          }
+        }
+
+        // Lock badge
+        if (quality >= 0.72) {
+          lockBadge.textContent = "CARRIER LOCKED";
+          lockBadge.className = "panel-badge locked";
+        } else if (quality >= 0.28) {
+          lockBadge.textContent = "WEAK EMANATION";
+          lockBadge.className = "panel-badge weak";
+        } else {
+          lockBadge.textContent = "NO CARRIER LOCK";
+          lockBadge.className = "panel-badge lost";
+        }
+
+        // HUD
+        hudFreq.textContent = `FREQ: ${state.freq.toFixed(2)} MHz`;
+        hudMode.textContent = `PHOSPHOR: ${PHOSPHORS[state.phosphor].name}`;
+        hudSync.textContent = `H-HOLD: ${(nearest.hRate + state.hSync * 0.08).toFixed(2)} kHz · V-HOLD: ${(nearest.vRate + state.vSync * 0.1).toFixed(1)} Hz`;
+        hudShield.textContent = `SHIELD: -${state.shieldDb} dB`;
+        specReadout.textContent = `NEAREST: ${nearest.freq.toFixed(2)} MHz · NOISE FLOOR: ${noiseFloor} dBm`;
+
+        // Brief card
+        briefTitle.textContent = nearest.title;
+        briefFreq.textContent = `TARGET: ${nearest.freq.toFixed(2)} MHz`;
+        briefText.textContent = nearest.brief;
+
+        // Highlight active preset
+        document.querySelectorAll(".preset-card").forEach(btn => {
+          btn.classList.toggle("active", btn.dataset.id === nearest.id && minDelta < 2.2);
+        });
+
+        updateAudioParams();
+      }
+
+      /* =========================================================================
+         7. Main CRT Phosphor Pixel-Buffer Loop
+         ========================================================================= */
+      let tick = 0;
+
+      function drawCRT() {
+        const carrier = state.nearestCarrier;
+        const p = PHOSPHORS[state.phosphor];
+        const key = carrier.renderMode + "_" + Math.floor(tick / 8);
+        if (cachedRenderMode !== key) {
+          renderSourcePattern(carrier, tick);
+        }
+
+        const out = frameImgData.data;
+        const src = cachedSrcPixels;
+        const lock = state.lockQuality;
+        const hDrift = state.hSync; // -100 to 100
+        const vDrift = state.vSync; // -100 to 100
+
+        // Vertical roll offset when V-hold is misaligned
+        const vOffset = Math.floor((vDrift !== 0 ? (tick * vDrift * 0.08) : 0) % H + H) % H;
+        // Horizontal tear phase when H-hold is misaligned
+        const hPhase = tick * hDrift * 0.14;
+
+        const baseR = p.bg[0];
+        const baseG = p.bg[1];
+        const baseB = p.bg[2];
+        const pR = p.rgb[0];
+        const pG = p.rgb[1];
+        const pB = p.rgb[2];
+
+        const noiseStrength = 1 - lock * 0.88;
+        const syncLossBoost = Math.min(0.4, (Math.abs(hDrift) + Math.abs(vDrift)) / 400);
+
+        for (let y = 0; y < H; y++) {
+          // Per-row horizontal shift (creates real analog CRT tearing)
+          const rowShift = Math.floor(
+            (hDrift !== 0 ? (y * hDrift * 0.09 + hPhase) : 0) +
+            (lock < 0.65 ? Math.sin(y * 0.18 + tick * 0.5) * (1 - lock) * 16 : 0)
+          );
+          const sy = (y + vOffset) % H;
+          const scanDim = (y % 2 === 0) ? 1.0 : 0.78;
+          const rowBase = sy * W;
+          const dstBase = y * W;
+
+          for (let x = 0; x < W; x++) {
+            const sx = ((x + rowShift) % W + W) % W;
+            const sIdx = (rowBase + sx) * 4;
+            const sPrevIdx = (rowBase + Math.max(0, sx - 2)) * 4;
+
+            // Raw luminance
+            const lum = src[sIdx] / 255;
+            // Edge derivative simulation (dV/dt) characteristic of Van Eck RF radiation!
+            const prevLum = src[sPrevIdx] / 255;
+            const edge = Math.abs(lum - prevLum) * 1.45;
+
+            // Blend body luminance and high-frequency edge spikes
+            const sigVal = Math.min(1, (lum * 0.62 + edge * 0.82) * lock);
+
+            // Fast pseudo-random static noise
+            const n = ((Math.sin((x * 12.9898 + y * 78.233 + tick * 4.13)) * 43758.5453) % 1 + 1) % 1;
+            const staticVal = (n - 0.15) * (noiseStrength + syncLossBoost * 0.35) * 0.72;
+
+            // Horizontal sync blanking bar during heavy vertical roll
+            const vBar = (Math.abs(vDrift) > 6 && (sy < 6 || sy > H - 6)) ? -0.35 : 0;
+
+            const intensity = Math.max(0, Math.min(1.25, (sigVal + staticVal + vBar) * scanDim));
+            const dIdx = (dstBase + x) * 4;
+
+            out[dIdx]     = Math.min(255, baseR + pR * intensity);
+            out[dIdx + 1] = Math.min(255, baseG + pG * intensity);
+            out[dIdx + 2] = Math.min(255, baseB + pB * intensity);
+            out[dIdx + 3] = 255;
+          }
+        }
+
+        crtCtx.putImageData(frameImgData, 0, 0);
+      }
+
+      /* =========================================================================
+         8. RF Spectrum Analyzer & Scrolling Waterfall
+         ========================================================================= */
+      const specW = specCanvas.width;
+      const specH = specCanvas.height;
+      const splitY = 74;
+      const waterfallImg = specCtx.createImageData(specW, specH - splitY);
+
+      function freqToX(f) {
+        return ((f - 50) / 200) * specW;
+      }
+
+      function xToFreq(x) {
+        const clamped = Math.max(0, Math.min(specW, x));
+        return Math.round((50 + (clamped / specW) * 200) * 20) / 20;
+      }
+
+      function drawSpectrum() {
+        const p = PHOSPHORS[state.phosphor];
+        // Clear top spectrum plot
+        specCtx.fillStyle = "#040605";
+        specCtx.fillRect(0, 0, specW, splitY);
+
+        // Horizontal graticule lines
+        specCtx.strokeStyle = "rgba(53, 255, 130, 0.08)";
+        specCtx.lineWidth = 1;
+        for (let y = 16; y < splitY; y += 18) {
+          specCtx.beginPath();
+          specCtx.moveTo(0, y);
+          specCtx.lineTo(specW, y);
+          specCtx.stroke();
+        }
+
+        // Compute spectrum array
+        const rowValues = new Float32Array(specW);
+        specCtx.beginPath();
+        for (let x = 0; x < specW; x++) {
+          const f = 50 + (x / specW) * 200;
+          let amp = 0.08 + Math.random() * 0.07;
+
+          for (let i = 0; i < CARRIERS.length; i++) {
+            const c = CARRIERS[i];
+            const d = f - c.freq;
+            const bw = c.bandwidth * 0.85;
+            const peak = Math.exp(-(d * d) / (2 * bw * bw));
+            const shieldScale = Math.max(0.06, 1 - state.shieldDb / 70);
+            amp += peak * 0.78 * shieldScale;
+          }
+
+          amp = Math.min(0.98, amp);
+          rowValues[x] = amp;
+
+          const y = splitY - 4 - amp * (splitY - 12);
+          if (x === 0) specCtx.moveTo(x, y);
+          else specCtx.lineTo(x, y);
+        }
+
+        specCtx.strokeStyle = p.hex;
+        specCtx.lineWidth = 1.6;
+        specCtx.stroke();
+
+        // Scroll waterfall down by 1px
+        const wfH = specH - splitY;
+        const data = waterfallImg.data;
+        data.copyWithin(specW * 4, 0, (wfH - 1) * specW * 4);
+
+        for (let x = 0; x < specW; x++) {
+          const v = rowValues[x];
+          const idx = x * 4;
+          data[idx]     = Math.min(255, Math.floor(p.rgb[0] * v * v + 40 * v * v * v));
+          data[idx + 1] = Math.min(255, Math.floor(p.rgb[1] * v));
+          data[idx + 2] = Math.min(255, Math.floor(p.rgb[2] * v * 0.85));
+          data[idx + 3] = 255;
+        }
+        specCtx.putImageData(waterfallImg, 0, splitY);
+
+        // Draw tuning cursor line
+        const cursorX = freqToX(state.freq);
+        specCtx.strokeStyle = "#ffb020";
+        specCtx.lineWidth = 2;
+        specCtx.beginPath();
+        specCtx.moveTo(cursorX, 0);
+        specCtx.lineTo(cursorX, specH);
+        specCtx.stroke();
+      }
+
+      /* =========================================================================
+         9. Animation Loop
+         ========================================================================= */
+      function loop() {
+        tick++;
+        drawCRT();
+        drawSpectrum();
+        requestAnimationFrame(loop);
+      }
+
+      /* =========================================================================
+         10. Wire Up Controls & Presets
+         ========================================================================= */
+      function setFreq(val) {
+        const clamped = Math.max(50, Math.min(250, Math.round(val * 20) / 20));
+        state.freq = clamped;
+        freqSlider.value = clamped.toFixed(2);
+        computeTelemetry();
+      }
+
+      freqSlider.addEventListener("input", () => setFreq(parseFloat(freqSlider.value)));
+      document.getElementById("stepDownBig").addEventListener("click", () => setFreq(state.freq - 1));
+      document.getElementById("stepDownSmall").addEventListener("click", () => setFreq(state.freq - 0.05));
+      document.getElementById("stepUpSmall").addEventListener("click", () => setFreq(state.freq + 0.05));
+      document.getElementById("stepUpBig").addEventListener("click", () => setFreq(state.freq + 1));
+
+      hSyncSlider.addEventListener("input", () => {
+        state.hSync = parseInt(hSyncSlider.value, 10);
+        hSyncVal.textContent = `${state.hSync}%`;
+        computeTelemetry();
+      });
+
+      vSyncSlider.addEventListener("input", () => {
+        state.vSync = parseInt(vSyncSlider.value, 10);
+        vSyncVal.textContent = `${state.vSync}%`;
+        computeTelemetry();
+      });
+
+      document.getElementById("autoSyncBtn").addEventListener("click", () => {
+        state.hSync = 0;
+        state.vSync = 0;
+        hSyncSlider.value = "0";
+        vSyncSlider.value = "0";
+        hSyncVal.textContent = "0%";
+        vSyncVal.textContent = "0%";
+        computeTelemetry();
+      });
+
+      document.querySelectorAll("[data-phosphor]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.phosphor = btn.dataset.phosphor;
+          document.querySelectorAll("[data-phosphor]").forEach(b => b.classList.toggle("active", b === btn));
+          phosphorDesc.textContent = PHOSPHORS[state.phosphor].desc;
+          computeTelemetry();
+        });
+      });
+
+      document.querySelectorAll("[data-shield]").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.shieldDb = parseInt(btn.dataset.shield, 10);
+          state.shieldLabel = btn.dataset.label;
+          document.querySelectorAll("[data-shield]").forEach(b => b.classList.toggle("active", b === btn));
+          shieldLossReadout.textContent = state.shieldDb === 0 ? "0 dB Loss" : `-${state.shieldDb} dB Loss`;
+          computeTelemetry();
+        });
+      });
+
+      audioToggleBtn.addEventListener("click", toggleAudio);
+      volumeSlider.addEventListener("input", () => {
+        const v = parseInt(volumeSlider.value, 10);
+        state.volume = v / 100;
+        volVal.textContent = `${v}%`;
+        updateAudioParams();
+      });
+
+      // Click / Drag directly on RF spectrum canvas to tune
+      let draggingSpec = false;
+      function tuneFromPointer(e) {
+        const rect = specCanvas.getBoundingClientRect();
+        const relX = (e.clientX - rect.left) * (specW / rect.width);
+        setFreq(xToFreq(relX));
+      }
+      specCanvas.addEventListener("pointerdown", e => {
+        draggingSpec = true;
+        specCanvas.setPointerCapture(e.pointerId);
+        tuneFromPointer(e);
+      });
+      specCanvas.addEventListener("pointermove", e => {
+        if (draggingSpec) tuneFromPointer(e);
+      });
+      specCanvas.addEventListener("pointerup", () => { draggingSpec = false; });
+      specCanvas.addEventListener("pointercancel", () => { draggingSpec = false; });
+
+      // Render Preset Cards
+      const presetsGrid = document.getElementById("presetsGrid");
+      CARRIERS.forEach(c => {
+        const btn = document.createElement("button");
+        btn.type = "button";
+        btn.className = "preset-card";
+        btn.dataset.id = c.id;
+        btn.innerHTML = `
+          <div class="preset-top">
+            <span class="preset-freq">${c.freq.toFixed(2)} MHz</span>
+            <span class="preset-year">${c.year}</span>
+          </div>
+          <div class="preset-name">${c.shortTitle}</div>
+          <div class="preset-sub">${c.vector}</div>
+        `;
+        btn.addEventListener("click", () => {
+          setFreq(c.freq);
+          document.getElementById("main-workstation").scrollIntoView({ behavior: "smooth", block: "start" });
+        });
+        presetsGrid.appendChild(btn);
+      });
+
+      /* =========================================================================
+         11. Declassified Timeline & Dossier Inspector
+         ========================================================================= */
+      const timelineList = document.getElementById("timelineList");
+      const dossierStamp = document.getElementById("dossierStamp");
+      const dossierTitle = document.getElementById("dossierTitle");
+      const dossierMeta = document.getElementById("dossierMeta");
+      const dossierDesc = document.getElementById("dossierDesc");
+      const dossierDoc = document.getElementById("dossierDoc");
+      const dossierVector = document.getElementById("dossierVector");
+      const dossierTuneBtn = document.getElementById("dossierTuneBtn");
+
+      function updateDossier(item) {
+        state.selectedTimelineId = item.id;
+        dossierStamp.textContent = item.stamp;
+        dossierTitle.textContent = item.title;
+        dossierMeta.textContent = `${item.year} · ${item.category} · Target Carrier ${item.freq.toFixed(2)} MHz`;
+        dossierDesc.textContent = item.dossier;
+        dossierDoc.textContent = item.doc;
+        dossierVector.textContent = item.vector;
+        dossierTuneBtn.onclick = () => {
+          setFreq(item.freq);
+          document.getElementById("main-workstation").scrollIntoView({ behavior: "smooth", block: "start" });
+        };
+        document.querySelectorAll(".timeline-item").forEach(el => {
+          el.classList.toggle("active", el.dataset.id === item.id);
+        });
+      }
+
+      function renderTimeline() {
+        timelineList.innerHTML = "";
+        const items = state.activeFilter === "ALL"
+          ? CARRIERS
+          : CARRIERS.filter(c => c.category === state.activeFilter);
+
+        items.forEach(item => {
+          const btn = document.createElement("button");
+          btn.type = "button";
+          btn.className = "timeline-item" + (item.id === state.selectedTimelineId ? " active" : "");
+          btn.dataset.id = item.id;
+          btn.innerHTML = `
+            <span class="tl-year">${item.year}</span>
+            <div class="tl-body">
+              <div class="tl-title">${item.shortTitle}</div>
+              <div class="tl-summary">${item.brief}</div>
+            </div>
+            <span class="tl-tag">${item.category}</span>
+          `;
+          btn.addEventListener("click", () => updateDossier(item));
+          timelineList.appendChild(btn);
+        });
+
+        if (items.length > 0 && !items.some(i => i.id === state.selectedTimelineId)) {
+          updateDossier(items[0]);
+        }
+      }
+
+      document.querySelectorAll(".filter-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.activeFilter = btn.dataset.filter;
+          document.querySelectorAll(".filter-btn").forEach(b => b.classList.toggle("active", b === btn));
+          renderTimeline();
+        });
+      });
+
+      /* =========================================================================
+         12. EM Shielding & Skin-Depth Physics Calculator
+         ========================================================================= */
+      const MATERIALS = {
+        copper:   { sigma: 5.96e7, mur: 1 },
+        aluminum: { sigma: 3.50e7, mur: 1 },
+        steel:    { sigma: 1.00e7, mur: 100 },
+        mumetal:  { sigma: 1.60e6, mur: 20000 }
+      };
+
+      const calcMaterial = document.getElementById("calcMaterial");
+      const calcFreq = document.getElementById("calcFreq");
+      const calcThickness = document.getElementById("calcThickness");
+      const calcWave = document.getElementById("calcWave");
+      const resSkinDepth = document.getElementById("resSkinDepth");
+      const resAbsorption = document.getElementById("resAbsorption");
+      const resTotalSE = document.getElementById("resTotalSE");
+
+      function updateShieldCalc() {
+        const mat = MATERIALS[calcMaterial.value];
+        const fHz = Math.max(1e5, parseFloat(calcFreq.value || 135.4) * 1e6);
+        const tM = Math.max(1e-6, parseFloat(calcThickness.value || 0.5) * 1e-3);
+        const mu0 = 4 * Math.PI * 1e-7;
+        const mu = mu0 * mat.mur;
+
+        // Skin depth δ = 1 / sqrt(π f μ σ)
+        const delta = 1 / Math.sqrt(Math.PI * fHz * mu * mat.sigma);
+        const deltaUm = delta * 1e6;
+
+        // Absorption loss A = 8.686 * (t / δ) dB
+        const absorption = 8.686 * (tM / delta);
+
+        // Reflection loss R (Schelkunoff plane-wave/near-field approximation)
+        const fMHz = fHz / 1e6;
+        const sigmaRel = mat.sigma / 5.8e7;
+        let reflection = 168 - 10 * Math.log10((fMHz * mat.mur) / sigmaRel);
+        if (calcWave.value === "efield") reflection += 24;
+        if (calcWave.value === "hfield") reflection -= 32;
+        reflection = Math.max(0, reflection);
+
+        const totalSE = absorption + reflection;
+
+        resSkinDepth.textContent = deltaUm < 1000 ? `${deltaUm.toFixed(2)} μm` : `${(deltaUm / 1000).toFixed(2)} mm`;
+        resAbsorption.textContent = `${absorption > 999 ? ">999" : absorption.toFixed(1)} dB`;
+        resTotalSE.textContent = `${totalSE > 999 ? ">999" : totalSE.toFixed(1)} dB`;
+      }
+
+      [calcMaterial, calcFreq, calcThickness, calcWave].forEach(el => {
+        el.addEventListener("input", updateShieldCalc);
+        el.addEventListener("change", updateShieldCalc);
+      });
+
+      document.getElementById("syncCalcFreqBtn").addEventListener("click", () => {
+        calcFreq.value = state.freq.toFixed(2);
+        updateShieldCalc();
+      });
+
+      /* =========================================================================
+         13. Boot
+         ========================================================================= */
+      computeTelemetry();
+      renderTimeline();
+      updateDossier(CARRIERS[3]);
+      updateShieldCalc();
+      loop();
+    })();
+  </script>
+</body>
+</html>
