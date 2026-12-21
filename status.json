@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T02:14:49.020Z",
+  "updatedAt": "2026-12-21T02:42:31.356Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 17,
     "built": 0,
-    "inProgress": 0,
-    "planned": 83
+    "inProgress": 1,
+    "planned": 82
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 18,
+    "slug": "tcp-handshake-microscope",
+    "name": "TCP State Machine Wall",
+    "day": 6,
+    "startedAt": "2026-12-21T02:42:31.355Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -219,7 +225,7 @@
     {
       "id": 18,
       "slug": "tcp-handshake-microscope",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Netlify",
       "liveUrl": "https://tcp-wall.netlify.app",
       "repoUrl": "https://github.com/1nc0gn30/tcp-handshake-microscope",
