@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T05:44:16.686Z",
+  "updatedAt": "2026-12-21T06:12:34.581Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 24,
     "built": 0,
-    "inProgress": 0,
-    "planned": 76
+    "inProgress": 1,
+    "planned": 75
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 25,
+    "slug": "x86-opcode-matrix",
+    "name": "1-Byte x86 Heatmap",
+    "day": 8,
+    "startedAt": "2026-12-21T06:12:34.580Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -303,7 +309,7 @@
     {
       "id": 25,
       "slug": "x86-opcode-matrix",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Codeberg Pages",
       "liveUrl": "https://1nc0gn30.codeberg.page/x86-heatmap",
       "repoUrl": "https://github.com/1nc0gn30/x86-opcode-matrix",
