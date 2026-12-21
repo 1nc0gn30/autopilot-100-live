@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-21T22:12:48.596Z",
+  "updatedAt": "2026-12-21T22:16:03.994Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 55,
+    "live": 56,
     "built": 0,
     "inProgress": 1,
     "planned": 43
@@ -693,14 +693,14 @@
     {
       "id": 57,
       "slug": "kinetic-blueprint-unfold",
-      "status": "In Progress",
-      "host": "Netlify",
-      "liveUrl": "https://blueprint-fold-cinema.netlify.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/kinetic-blueprint-unfold/",
       "repoUrl": "https://github.com/1nc0gn30/kinetic-blueprint-unfold",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 91213,
+      "builtAt": "2026-12-21T22:15:56.818Z",
+      "deployedAt": "2026-12-21T22:16:03.993Z"
     },
     {
       "id": 58,
