@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T04:44:44.715Z",
+  "updatedAt": "2026-12-22T05:12:54.965Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 69,
     "built": 0,
     "inProgress": 1,
-    "planned": 30
+    "planned": 29
   },
   "currentlyBuilding": {
     "id": 33,
@@ -861,7 +861,7 @@
     {
       "id": 71,
       "slug": "arpanet-1969-log-viewer",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Firebase Hosting",
       "liveUrl": "https://imp-1969-log.web.app",
       "repoUrl": "https://github.com/1nc0gn30/arpanet-1969-log-viewer",
