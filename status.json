@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T13:43:02.540Z",
+  "updatedAt": "2026-12-22T13:46:11.862Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 86,
+    "live": 87,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 12
   },
-  "currentlyBuilding": {
-    "id": 88,
-    "slug": "knots-and-hitches-lab",
-    "name": "Topological Knot Bench",
-    "day": 27,
-    "startedAt": "2026-12-22T13:43:02.538Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1065,14 +1059,14 @@
     {
       "id": 88,
       "slug": "knots-and-hitches-lab",
-      "status": "In Progress",
+      "status": "Live",
       "host": "GitHub Pages",
-      "liveUrl": "https://1nc0gn30.github.io/knot-bench",
+      "liveUrl": "https://1nc0gn30.github.io/knots-and-hitches-lab/",
       "repoUrl": "https://github.com/1nc0gn30/knots-and-hitches-lab",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 86255,
+      "builtAt": "2026-12-22T13:46:05.181Z",
+      "deployedAt": "2026-12-22T13:46:11.861Z"
     },
     {
       "id": 89,
