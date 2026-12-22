@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T06:12:55.792Z",
+  "updatedAt": "2026-12-22T06:14:54.789Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 71,
+    "live": 72,
     "built": 0,
     "inProgress": 1,
     "planned": 27
@@ -885,14 +885,14 @@
     {
       "id": 73,
       "slug": "film-credit-crawl-gen",
-      "status": "In Progress",
-      "host": "Netlify",
-      "liveUrl": "https://credit-choreo.netlify.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/film-credit-crawl-gen/",
       "repoUrl": "https://github.com/1nc0gn30/film-credit-crawl-gen",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 98955,
+      "builtAt": "2026-12-22T06:14:48.297Z",
+      "deployedAt": "2026-12-22T06:14:54.788Z"
     },
     {
       "id": 74,
