@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T19:13:07.573Z",
+  "updatedAt": "2026-12-22T19:15:54.245Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 97,
+    "live": 98,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 1
   },
-  "currentlyBuilding": {
-    "id": 99,
-    "slug": "living-aquarium-tabs",
-    "name": "ASCII Tide Pool",
-    "day": 30,
-    "startedAt": "2026-12-22T19:13:07.572Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1197,14 +1191,14 @@
     {
       "id": 99,
       "slug": "living-aquarium-tabs",
-      "status": "In Progress",
-      "host": "Surge.sh",
-      "liveUrl": "https://ascii-tide-pool.surge.sh",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/living-aquarium-tabs/",
       "repoUrl": "https://github.com/1nc0gn30/living-aquarium-tabs",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 80098,
+      "builtAt": "2026-12-22T19:15:47.497Z",
+      "deployedAt": "2026-12-22T19:15:54.243Z"
     },
     {
       "id": 100,
