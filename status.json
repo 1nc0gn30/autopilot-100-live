@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T07:42:57.145Z",
+  "updatedAt": "2026-12-22T07:44:37.660Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 74,
+    "live": 75,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 24
   },
-  "currentlyBuilding": {
-    "id": 76,
-    "slug": "glass-labyrinth-mirror",
-    "name": "Kaleido Prism Hall",
-    "day": 24,
-    "startedAt": "2026-12-22T07:42:57.144Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -921,14 +915,14 @@
     {
       "id": 76,
       "slug": "glass-labyrinth-mirror",
-      "status": "In Progress",
-      "host": "Vercel",
-      "liveUrl": "https://kaleido-prism.vercel.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/glass-labyrinth-mirror/",
       "repoUrl": "https://github.com/1nc0gn30/glass-labyrinth-mirror",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 72359,
+      "builtAt": "2026-12-22T07:44:31.173Z",
+      "deployedAt": "2026-12-22T07:44:37.659Z"
     },
     {
       "id": 77,
