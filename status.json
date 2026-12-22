@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T08:14:38.352Z",
+  "updatedAt": "2026-12-22T08:42:58.096Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 76,
     "built": 1,
-    "inProgress": 0,
-    "planned": 23
+    "inProgress": 1,
+    "planned": 22
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 78,
+    "slug": "diff-patience-visualizer",
+    "name": "Patience Diff Inspector",
+    "day": 24,
+    "startedAt": "2026-12-22T08:42:58.094Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -939,7 +945,7 @@
     {
       "id": 78,
       "slug": "diff-patience-visualizer",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "GitHub Pages",
       "liveUrl": "https://1nc0gn30.github.io/patience-diff",
       "repoUrl": "https://github.com/1nc0gn30/diff-patience-visualizer",
