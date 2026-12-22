@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T18:13:06.611Z",
+  "updatedAt": "2026-12-22T18:15:07.898Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 95,
+    "live": 96,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 3
   },
-  "currentlyBuilding": {
-    "id": 97,
-    "slug": "project-west-ford-1963",
-    "name": "480 Million Copper Needles",
-    "day": 30,
-    "startedAt": "2026-12-22T18:13:06.610Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1173,14 +1167,14 @@
     {
       "id": 97,
       "slug": "project-west-ford-1963",
-      "status": "In Progress",
-      "host": "Netlify",
-      "liveUrl": "https://west-ford-1963.netlify.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/project-west-ford-1963/",
       "repoUrl": "https://github.com/1nc0gn30/project-west-ford-1963",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 88440,
+      "builtAt": "2026-12-22T18:15:00.977Z",
+      "deployedAt": "2026-12-22T18:15:07.897Z"
     },
     {
       "id": 98,
