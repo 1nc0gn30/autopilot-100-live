@@ -1,21 +1,21 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T06:44:36.390Z",
+  "updatedAt": "2026-12-22T07:12:56.689Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 73,
-    "built": 0,
+    "built": 1,
     "inProgress": 1,
-    "planned": 26
+    "planned": 25
   },
   "currentlyBuilding": {
-    "id": 33,
-    "slug": "glass-caustics-pool",
-    "name": "Caustic Bathhouse",
-    "day": 11,
-    "startedAt": "2026-12-21T10:12:38.042Z"
+    "id": 75,
+    "slug": "museum-of-dial-tones",
+    "name": "World Dial Tone Map",
+    "day": 23,
+    "startedAt": "2026-12-22T07:12:56.688Z"
   },
   "sites": [
     {
@@ -405,7 +405,7 @@
     {
       "id": 33,
       "slug": "glass-caustics-pool",
-      "status": "In Progress",
+      "status": "Built",
       "host": "Firebase Hosting",
       "liveUrl": "https://caustic-bathhouse.web.app",
       "repoUrl": "https://github.com/1nc0gn30/glass-caustics-pool",
@@ -909,7 +909,7 @@
     {
       "id": 75,
       "slug": "museum-of-dial-tones",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Cloudflare Pages",
       "liveUrl": "https://world-dial-tones.pages.dev",
       "repoUrl": "https://github.com/1nc0gn30/museum-of-dial-tones",
