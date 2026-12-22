@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T15:15:13.810Z",
+  "updatedAt": "2026-12-22T15:43:04.362Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 90,
     "built": 1,
-    "inProgress": 0,
-    "planned": 9
+    "inProgress": 1,
+    "planned": 8
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 92,
+    "slug": "lissajous-oscilloscope",
+    "name": "Tektronix XY Scope",
+    "day": 28,
+    "startedAt": "2026-12-22T15:43:04.360Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -1107,7 +1113,7 @@
     {
       "id": 92,
       "slug": "lissajous-oscilloscope",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Cloudflare Pages",
       "liveUrl": "https://tektronix-xy.pages.dev",
       "repoUrl": "https://github.com/1nc0gn30/lissajous-oscilloscope",
