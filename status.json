@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T11:46:52.630Z",
+  "updatedAt": "2026-12-22T12:13:01.174Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 83,
     "built": 1,
-    "inProgress": 0,
-    "planned": 16
+    "inProgress": 1,
+    "planned": 15
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 85,
+    "slug": "emoji-zwj-dissector",
+    "name": "Unicode ZWJ Dissector",
+    "day": 26,
+    "startedAt": "2026-12-22T12:13:01.172Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -1023,7 +1029,7 @@
     {
       "id": 85,
       "slug": "emoji-zwj-dissector",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Deno Deploy",
       "liveUrl": "https://zwj-dissector.deno.dev",
       "repoUrl": "https://github.com/1nc0gn30/emoji-zwj-dissector",
