@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T14:45:13.383Z",
+  "updatedAt": "2026-12-22T15:13:03.884Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 89,
     "built": 1,
-    "inProgress": 0,
-    "planned": 10
+    "inProgress": 1,
+    "planned": 9
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 91,
+    "slug": "json-schema-diff-lens",
+    "name": "Breaking API Diff Lens",
+    "day": 28,
+    "startedAt": "2026-12-22T15:13:03.883Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -1095,7 +1101,7 @@
     {
       "id": 91,
       "slug": "json-schema-diff-lens",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Firebase Hosting",
       "liveUrl": "https://api-diff-lens.web.app",
       "repoUrl": "https://github.com/1nc0gn30/json-schema-diff-lens",
