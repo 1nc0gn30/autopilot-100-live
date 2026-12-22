@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T06:14:54.789Z",
+  "updatedAt": "2026-12-22T06:42:56.252Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 72,
     "built": 0,
     "inProgress": 1,
-    "planned": 27
+    "planned": 26
   },
   "currentlyBuilding": {
     "id": 33,
@@ -897,7 +897,7 @@
     {
       "id": 74,
       "slug": "oauth-pkce-diagram",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Deno Deploy",
       "liveUrl": "https://oauth-pkce-walk.deno.dev",
       "repoUrl": "https://github.com/1nc0gn30/oauth-pkce-diagram",
