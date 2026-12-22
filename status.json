@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T18:43:07.084Z",
+  "updatedAt": "2026-12-22T18:45:55.519Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 96,
+    "live": 97,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 2
   },
-  "currentlyBuilding": {
-    "id": 98,
-    "slug": "color-blind-palette-lens",
-    "name": "CVD Palette Stress Test",
-    "day": 30,
-    "startedAt": "2026-12-22T18:43:07.083Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1185,14 +1179,14 @@
     {
       "id": 98,
       "slug": "color-blind-palette-lens",
-      "status": "In Progress",
-      "host": "Cloudflare Pages",
-      "liveUrl": "https://cvd-stress-test.pages.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/color-blind-palette-lens/",
       "repoUrl": "https://github.com/1nc0gn30/color-blind-palette-lens",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 93515,
+      "builtAt": "2026-12-22T18:45:48.234Z",
+      "deployedAt": "2026-12-22T18:45:55.518Z"
     },
     {
       "id": 99,
