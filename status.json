@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T02:44:26.610Z",
+  "updatedAt": "2026-12-22T03:12:53.209Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 65,
     "built": 0,
     "inProgress": 1,
-    "planned": 34
+    "planned": 33
   },
   "currentlyBuilding": {
     "id": 33,
@@ -813,7 +813,7 @@
     {
       "id": 67,
       "slug": "ascii-clock-observatory",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Surge.sh",
       "liveUrl": "https://tiny-sky-elevator.surge.sh",
       "repoUrl": "https://github.com/1nc0gn30/ascii-clock-observatory",
