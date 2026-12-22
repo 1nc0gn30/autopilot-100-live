@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T11:43:00.733Z",
+  "updatedAt": "2026-12-22T11:46:52.630Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 82,
+    "live": 83,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 16
   },
-  "currentlyBuilding": {
-    "id": 84,
-    "slug": "topographic-contour-island",
-    "name": "Iso-Line Erosion Atlas",
-    "day": 26,
-    "startedAt": "2026-12-22T11:43:00.731Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1017,14 +1011,14 @@
     {
       "id": 84,
       "slug": "topographic-contour-island",
-      "status": "In Progress",
-      "host": "Netlify",
-      "liveUrl": "https://isoline-erosion.netlify.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/topographic-contour-island/",
       "repoUrl": "https://github.com/1nc0gn30/topographic-contour-island",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 94413,
+      "builtAt": "2026-12-22T11:46:45.953Z",
+      "deployedAt": "2026-12-22T11:46:52.629Z"
     },
     {
       "id": 85,
