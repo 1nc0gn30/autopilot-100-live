@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T09:15:28.493Z",
+  "updatedAt": "2026-12-22T09:42:59.005Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 78,
     "built": 1,
-    "inProgress": 0,
-    "planned": 21
+    "inProgress": 1,
+    "planned": 20
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 80,
+    "slug": "micro-wave-doppler",
+    "name": "Doppler Ripple Basin",
+    "day": 25,
+    "startedAt": "2026-12-22T09:42:59.004Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -963,7 +969,7 @@
     {
       "id": 80,
       "slug": "micro-wave-doppler",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Netlify",
       "liveUrl": "https://doppler-basin.netlify.app",
       "repoUrl": "https://github.com/1nc0gn30/micro-wave-doppler",
