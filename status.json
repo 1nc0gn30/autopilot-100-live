@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T04:14:58.460Z",
+  "updatedAt": "2026-12-22T04:42:54.510Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 68,
     "built": 0,
     "inProgress": 1,
-    "planned": 31
+    "planned": 30
   },
   "currentlyBuilding": {
     "id": 33,
@@ -849,7 +849,7 @@
     {
       "id": 70,
       "slug": "markdown-table-carpenter",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Vercel",
       "liveUrl": "https://table-carpenter.vercel.app",
       "repoUrl": "https://github.com/1nc0gn30/markdown-table-carpenter",
