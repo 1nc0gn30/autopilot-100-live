@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T05:42:55.377Z",
+  "updatedAt": "2026-12-22T05:44:51.369Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 70,
+    "live": 71,
     "built": 0,
     "inProgress": 1,
     "planned": 28
@@ -873,14 +873,14 @@
     {
       "id": 72,
       "slug": "double-pendulum-trace",
-      "status": "In Progress",
+      "status": "Live",
       "host": "GitHub Pages",
-      "liveUrl": "https://1nc0gn30.github.io/chaos-twin-pendulums",
+      "liveUrl": "https://1nc0gn30.github.io/double-pendulum-trace/",
       "repoUrl": "https://github.com/1nc0gn30/double-pendulum-trace",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 91451,
+      "builtAt": "2026-12-22T05:44:44.820Z",
+      "deployedAt": "2026-12-22T05:44:51.367Z"
     },
     {
       "id": 73,
