@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T01:44:21.874Z",
+  "updatedAt": "2026-12-22T02:12:52.304Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 63,
     "built": 0,
     "inProgress": 1,
-    "planned": 36
+    "planned": 35
   },
   "currentlyBuilding": {
     "id": 33,
@@ -789,7 +789,7 @@
     {
       "id": 65,
       "slug": "stuxnet-timeline-dossier",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Codeberg Pages",
       "liveUrl": "https://1nc0gn30.codeberg.page/centrifuge-dossier",
       "repoUrl": "https://github.com/1nc0gn30/stuxnet-timeline-dossier",
