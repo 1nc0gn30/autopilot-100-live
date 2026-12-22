@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T00:12:50.433Z",
+  "updatedAt": "2026-12-22T00:16:09.653Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 59,
+    "live": 60,
     "built": 0,
     "inProgress": 1,
     "planned": 39
@@ -741,14 +741,14 @@
     {
       "id": 61,
       "slug": "reaction-diffusion-coral",
-      "status": "In Progress",
-      "host": "Vercel",
-      "liveUrl": "https://gray-scott-coral.vercel.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/reaction-diffusion-coral/",
       "repoUrl": "https://github.com/1nc0gn30/reaction-diffusion-coral",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 85706,
+      "builtAt": "2026-12-22T00:16:03.026Z",
+      "deployedAt": "2026-12-22T00:16:09.652Z"
     },
     {
       "id": 62,
