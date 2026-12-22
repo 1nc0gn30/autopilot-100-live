@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T02:42:52.760Z",
+  "updatedAt": "2026-12-22T02:44:26.610Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 64,
+    "live": 65,
     "built": 0,
     "inProgress": 1,
     "planned": 34
@@ -801,14 +801,14 @@
     {
       "id": 66,
       "slug": "swiss-grid-poster-cut",
-      "status": "In Progress",
+      "status": "Live",
       "host": "GitHub Pages",
-      "liveUrl": "https://1nc0gn30.github.io/josef-grid-motion",
+      "liveUrl": "https://1nc0gn30.github.io/swiss-grid-poster-cut/",
       "repoUrl": "https://github.com/1nc0gn30/swiss-grid-poster-cut",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 79221,
+      "builtAt": "2026-12-22T02:44:20.041Z",
+      "deployedAt": "2026-12-22T02:44:26.609Z"
     },
     {
       "id": 67,
