@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T16:43:05.247Z",
+  "updatedAt": "2026-12-22T16:45:04.912Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 92,
+    "live": 93,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 6
   },
-  "currentlyBuilding": {
-    "id": 94,
-    "slug": "flipbook-cut-studio",
-    "name": "12fps Frame-Rate Teacher",
-    "day": 29,
-    "startedAt": "2026-12-22T16:43:05.245Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1137,14 +1131,14 @@
     {
       "id": 94,
       "slug": "flipbook-cut-studio",
-      "status": "In Progress",
+      "status": "Live",
       "host": "GitHub Pages",
-      "liveUrl": "https://1nc0gn30.github.io/12fps-teacher",
+      "liveUrl": "https://1nc0gn30.github.io/flipbook-cut-studio/",
       "repoUrl": "https://github.com/1nc0gn30/flipbook-cut-studio",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 92123,
+      "builtAt": "2026-12-22T16:44:57.912Z",
+      "deployedAt": "2026-12-22T16:45:04.911Z"
     },
     {
       "id": 95,
