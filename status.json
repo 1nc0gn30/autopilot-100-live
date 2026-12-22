@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T04:12:54.073Z",
+  "updatedAt": "2026-12-22T04:14:58.460Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 67,
+    "live": 68,
     "built": 0,
     "inProgress": 1,
     "planned": 31
@@ -837,14 +837,14 @@
     {
       "id": 69,
       "slug": "voxel-bonsai-terrarium",
-      "status": "In Progress",
-      "host": "Cloudflare Pages",
-      "liveUrl": "https://voxel-bonsai.pages.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/voxel-bonsai-terrarium/",
       "repoUrl": "https://github.com/1nc0gn30/voxel-bonsai-terrarium",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 93471,
+      "builtAt": "2026-12-22T04:14:52.549Z",
+      "deployedAt": "2026-12-22T04:14:58.459Z"
     },
     {
       "id": 70,
