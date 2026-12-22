@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T07:12:56.689Z",
+  "updatedAt": "2026-12-22T07:16:26.410Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 73,
+    "live": 74,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 25
   },
-  "currentlyBuilding": {
-    "id": 75,
-    "slug": "museum-of-dial-tones",
-    "name": "World Dial Tone Map",
-    "day": 23,
-    "startedAt": "2026-12-22T07:12:56.688Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -909,14 +903,14 @@
     {
       "id": 75,
       "slug": "museum-of-dial-tones",
-      "status": "In Progress",
-      "host": "Cloudflare Pages",
-      "liveUrl": "https://world-dial-tones.pages.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/museum-of-dial-tones/",
       "repoUrl": "https://github.com/1nc0gn30/museum-of-dial-tones",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 104351,
+      "builtAt": "2026-12-22T07:16:19.705Z",
+      "deployedAt": "2026-12-22T07:16:26.409Z"
     },
     {
       "id": 76,
