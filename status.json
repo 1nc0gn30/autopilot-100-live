@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T10:14:57.499Z",
+  "updatedAt": "2026-12-22T10:42:59.853Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 80,
     "built": 1,
-    "inProgress": 0,
-    "planned": 19
+    "inProgress": 1,
+    "planned": 18
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 82,
+    "slug": "wireguard-noise-ik",
+    "name": "Noise_IK Handshake Card",
+    "day": 25,
+    "startedAt": "2026-12-22T10:42:59.851Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -987,7 +993,7 @@
     {
       "id": 82,
       "slug": "wireguard-noise-ik",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Cloudflare Pages",
       "liveUrl": "https://noise-ik-card.pages.dev",
       "repoUrl": "https://github.com/1nc0gn30/wireguard-noise-ik",
