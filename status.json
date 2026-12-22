@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T17:13:05.725Z",
+  "updatedAt": "2026-12-22T17:14:27.469Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 93,
+    "live": 94,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 5
   },
-  "currentlyBuilding": {
-    "id": 95,
-    "slug": "cipher-disk-alberti",
-    "name": "Alberti Brass Disk 1467",
-    "day": 29,
-    "startedAt": "2026-12-22T17:13:05.723Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1149,14 +1143,14 @@
     {
       "id": 95,
       "slug": "cipher-disk-alberti",
-      "status": "In Progress",
-      "host": "Codeberg Pages",
-      "liveUrl": "https://1nc0gn30.codeberg.page/alberti-disk",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/cipher-disk-alberti/",
       "repoUrl": "https://github.com/1nc0gn30/cipher-disk-alberti",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 63093,
+      "builtAt": "2026-12-22T17:14:20.602Z",
+      "deployedAt": "2026-12-22T17:14:27.468Z"
     },
     {
       "id": 96,
