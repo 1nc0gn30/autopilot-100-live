@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T08:12:57.658Z",
+  "updatedAt": "2026-12-22T08:14:38.352Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 75,
+    "live": 76,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 23
   },
-  "currentlyBuilding": {
-    "id": 77,
-    "slug": "living-moss-clock",
-    "name": "Slow Clock (1 Day = 1 Frame)",
-    "day": 24,
-    "startedAt": "2026-12-22T08:12:57.656Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -933,14 +927,14 @@
     {
       "id": 77,
       "slug": "living-moss-clock",
-      "status": "In Progress",
-      "host": "Surge.sh",
-      "liveUrl": "https://slow-moss-clock.surge.sh",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/living-moss-clock/",
       "repoUrl": "https://github.com/1nc0gn30/living-moss-clock",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 69965,
+      "builtAt": "2026-12-22T08:14:31.421Z",
+      "deployedAt": "2026-12-22T08:14:38.350Z"
     },
     {
       "id": 78,
