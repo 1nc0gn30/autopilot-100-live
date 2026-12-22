@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T16:13:04.811Z",
+  "updatedAt": "2026-12-22T16:14:53.635Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 91,
+    "live": 92,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 7
   },
-  "currentlyBuilding": {
-    "id": 93,
-    "slug": "brutalist-neon-sign-room",
-    "name": "Bent Glass Neon Shop",
-    "day": 29,
-    "startedAt": "2026-12-22T16:13:04.809Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1125,14 +1119,14 @@
     {
       "id": 93,
       "slug": "brutalist-neon-sign-room",
-      "status": "In Progress",
-      "host": "Vercel",
-      "liveUrl": "https://bent-neon-shop.vercel.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/brutalist-neon-sign-room/",
       "repoUrl": "https://github.com/1nc0gn30/brutalist-neon-sign-room",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 75029,
+      "builtAt": "2026-12-22T16:14:46.300Z",
+      "deployedAt": "2026-12-22T16:14:53.633Z"
     },
     {
       "id": 94,
