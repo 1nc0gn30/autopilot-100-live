@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T12:43:01.629Z",
+  "updatedAt": "2026-12-22T12:45:21.232Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 84,
+    "live": 85,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 14
   },
-  "currentlyBuilding": {
-    "id": 86,
-    "slug": "tiny-weather-vending",
-    "name": "Midnight Vending Machine",
-    "day": 27,
-    "startedAt": "2026-12-22T12:43:01.627Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1041,14 +1035,14 @@
     {
       "id": 86,
       "slug": "tiny-weather-vending",
-      "status": "In Progress",
-      "host": "Vercel",
-      "liveUrl": "https://midnight-vending.vercel.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/tiny-weather-vending/",
       "repoUrl": "https://github.com/1nc0gn30/tiny-weather-vending",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 102926,
+      "builtAt": "2026-12-22T12:45:14.429Z",
+      "deployedAt": "2026-12-22T12:45:21.231Z"
     },
     {
       "id": 87,
