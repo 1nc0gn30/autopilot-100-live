@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T19:43:08.095Z",
+  "updatedAt": "2026-12-22T19:45:36.009Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 98,
+    "live": 99,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 0
   },
-  "currentlyBuilding": {
-    "id": 100,
-    "slug": "autopilot-100-museum",
-    "name": "Season 3 Finale: The 100-Site Hall",
-    "day": 30,
-    "startedAt": "2026-12-22T19:43:08.093Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1209,14 +1203,14 @@
     {
       "id": 100,
       "slug": "autopilot-100-museum",
-      "status": "In Progress",
-      "host": "Firebase Hosting",
-      "liveUrl": "https://autopilot-100-hall.web.app",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/autopilot-100-museum/",
       "repoUrl": "https://github.com/1nc0gn30/autopilot-100-museum",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 137879,
+      "builtAt": "2026-12-22T19:45:25.990Z",
+      "deployedAt": "2026-12-22T19:45:36.008Z"
     }
   ]
 }
