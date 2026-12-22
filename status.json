@@ -1,16 +1,22 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T14:15:15.602Z",
+  "updatedAt": "2026-12-22T14:43:03.419Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
     "live": 88,
     "built": 1,
-    "inProgress": 0,
-    "planned": 11
+    "inProgress": 1,
+    "planned": 10
   },
-  "currentlyBuilding": null,
+  "currentlyBuilding": {
+    "id": 90,
+    "slug": "teletype-baudot-1930",
+    "name": "5-Bit Baudot Telegraph",
+    "day": 28,
+    "startedAt": "2026-12-22T14:43:03.418Z"
+  },
   "sites": [
     {
       "id": 1,
@@ -1083,7 +1089,7 @@
     {
       "id": 90,
       "slug": "teletype-baudot-1930",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Surge.sh",
       "liveUrl": "https://baudot-1930.surge.sh",
       "repoUrl": "https://github.com/1nc0gn30/teletype-baudot-1930",
