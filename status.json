@@ -1,22 +1,16 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T17:43:06.154Z",
+  "updatedAt": "2026-12-22T17:45:10.150Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
     "total": 100,
-    "live": 94,
+    "live": 95,
     "built": 1,
-    "inProgress": 1,
+    "inProgress": 0,
     "planned": 4
   },
-  "currentlyBuilding": {
-    "id": 96,
-    "slug": "http3-quic-migration",
-    "name": "QUIC Connection Migration",
-    "day": 29,
-    "startedAt": "2026-12-22T17:43:06.153Z"
-  },
+  "currentlyBuilding": null,
   "sites": [
     {
       "id": 1,
@@ -1161,14 +1155,14 @@
     {
       "id": 96,
       "slug": "http3-quic-migration",
-      "status": "In Progress",
-      "host": "Deno Deploy",
-      "liveUrl": "https://quic-migration.deno.dev",
+      "status": "Live",
+      "host": "GitHub Pages",
+      "liveUrl": "https://1nc0gn30.github.io/http3-quic-migration/",
       "repoUrl": "https://github.com/1nc0gn30/http3-quic-migration",
-      "builtModel": "",
-      "sizeBytes": 0,
-      "builtAt": "",
-      "deployedAt": ""
+      "builtModel": "gemini-helium-medium",
+      "sizeBytes": 87980,
+      "builtAt": "2026-12-22T17:45:02.516Z",
+      "deployedAt": "2026-12-22T17:45:10.149Z"
     },
     {
       "id": 97,
