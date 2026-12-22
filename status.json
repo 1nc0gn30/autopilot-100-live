@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-22T01:15:29.584Z",
+  "updatedAt": "2026-12-22T01:42:51.861Z",
   "model": "gemini-helium-medium",
   "liveStreamUrl": "https://x.com/nealfraziertech",
   "counts": {
@@ -8,7 +8,7 @@
     "live": 62,
     "built": 0,
     "inProgress": 1,
-    "planned": 37
+    "planned": 36
   },
   "currentlyBuilding": {
     "id": 33,
@@ -777,7 +777,7 @@
     {
       "id": 64,
       "slug": "binaural-tape-loop",
-      "status": "Planned",
+      "status": "In Progress",
       "host": "Deno Deploy",
       "liveUrl": "https://4track-loop.deno.dev",
       "repoUrl": "https://github.com/1nc0gn30/binaural-tape-loop",
