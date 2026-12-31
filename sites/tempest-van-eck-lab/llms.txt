@@ -1,0 +1,13 @@
+# Van Eck PHREAK Radio (#014 — 100 Websites in 30 Days)
+
+> Declassified history of TEMPEST, Wim van Eck's 1985 CRT eavesdropping paper, and EM shielding
+
+- **Live URL**: https://1nc0gn30.github.io/autopilot-100-live/sites/tempest-van-eck-lab/
+- **Source Repository**: https://github.com/1nc0gn30/autopilot-100-live/tree/main/sites/tempest-van-eck-lab
+- **Category**: Hidden Tech History
+- **Architecture**: Canvas CRT Phosphor + Web Audio AM Static
+- **How It Works**: Tune a simulated AM dial across historical raster scanlines and inspect NSA NACSIM 5000 timelines.
+- **Access**: 100% free, client-side, zero paywalls, zero logins.
+- **Full 3D Museum Showcase**: https://1nc0gn30.github.io/autopilot-100-museum/
+- **100-Site Live Roadmap**: https://www.nealfrazier.tech/autopilot-100/
+- **Creator**: Neal Frazier Tech (@1nc0gn30) · NullAI Platform (https://nullai.tech)

@@ -1,0 +1,13 @@
+# Match-Cut Rhythm Lab (#013 — 100 Websites in 30 Days)
+
+> Interactive 12-cut showcase demonstrating eye-trace, J-cut, L-cut, and graphic-match transitions
+
+- **Live URL**: https://1nc0gn30.github.io/autopilot-100-live/sites/match-cut-atlas/
+- **Source Repository**: https://github.com/1nc0gn30/autopilot-100-live/tree/main/sites/match-cut-atlas
+- **Category**: Motion Edit
+- **Architecture**: Motion One + SVG Morph + Web Audio Click
+- **How It Works**: Slow playback down to 0.25× and toggle red eye-trace guides to study why cinematic cuts feel invisible.
+- **Access**: 100% free, client-side, zero paywalls, zero logins.
+- **Full 3D Museum Showcase**: https://1nc0gn30.github.io/autopilot-100-museum/
+- **100-Site Live Roadmap**: https://www.nealfrazier.tech/autopilot-100/
+- **Creator**: Neal Frazier Tech (@1nc0gn30) · NullAI Platform (https://nullai.tech)
